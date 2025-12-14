@@ -1,0 +1,29 @@
+<svg width="800" height="1200" xmlns="http://www.w3.org/2000/svg" style="background-color:white">
+<rect width="100%" height="100%" fill="white"/>
+<text x="400.0" y="50" font-family="Arial" font-size="24" text-anchor="middle">Relaxed 1T'-WTe2 Monolayer (Top View)</text>
+<text x="400.0" y="80" font-family="Arial" font-size="18" fill="#555" text-anchor="middle">Corrected Z2 Structure (Zigzag W Chains)</text>
+<circle cx="275.5" cy="495.5" r="20" fill="#4169E1" stroke="black" stroke-width="2"/>
+<circle cx="100.0" cy="719.9" r="20" fill="#4169E1" stroke="black" stroke-width="2"/>
+<circle cx="100.0" cy="969.8" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<circle cx="275.5" cy="658.8" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<circle cx="100.0" cy="556.5" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<circle cx="275.5" cy="877.2" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<circle cx="100.0" cy="88.3" r="20" fill="#4169E1" stroke="black" stroke-width="2"/>
+<circle cx="100.0" cy="338.2" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<circle cx="275.5" cy="27.2" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<circle cx="275.5" cy="245.6" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<circle cx="626.5" cy="495.5" r="20" fill="#4169E1" stroke="black" stroke-width="2"/>
+<circle cx="451.0" cy="719.9" r="20" fill="#4169E1" stroke="black" stroke-width="2"/>
+<circle cx="451.0" cy="969.8" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<circle cx="626.5" cy="658.8" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<circle cx="451.0" cy="556.5" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<circle cx="626.5" cy="877.2" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<circle cx="451.0" cy="88.3" r="20" fill="#4169E1" stroke="black" stroke-width="2"/>
+<circle cx="451.0" cy="338.2" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<circle cx="626.5" cy="27.2" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<circle cx="626.5" cy="245.6" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<circle cx="100" cy="1150" r="20" fill="#4169E1" stroke="black" stroke-width="2"/>
+<text x="130" y="1155" font-family="Arial" font-size="16">Tungsten (W)</text>
+<circle cx="300" cy="1150" r="12" fill="#FFD700" stroke="black" stroke-width="2"/>
+<text x="330" y="1155" font-family="Arial" font-size="16">Tellurium (Te)</text>
+</svg>

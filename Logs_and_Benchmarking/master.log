@@ -1,0 +1,15 @@
+nohup: ignoring input
+Starting Autonomous Master Script for WTe2 (Step 1b: VC-RELAX)...
+Input: wte2.vc-relax.in
+Output: wte2.vc-relax.out
+Retries: 5
+========================================
+Starting Phase 1b (VC-Relaxation) - Attempt #1
+========================================
+Warning: ieee_invalid is signaling
+Warning: ieee_divide_by_zero is signaling
+Warning: ieee_inexact is signaling
+FORTRAN STOP
+Run finished with exit code 0
+Final Energy: -2983.07174282
+SUCCESS: VC-Relaxation step completed (JOB DONE).
