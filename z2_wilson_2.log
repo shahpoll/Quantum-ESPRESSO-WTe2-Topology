@@ -1,0 +1,6 @@
+nohup: ignoring input
+GOD MODE: Wilson Loop Z2 Calculation
+Running Z2 Analysis...
+ Error: berry module required, but no interpolation mesh given.
+Error: examine the output/error file for details
+Z2 Analysis Done. Checking output...

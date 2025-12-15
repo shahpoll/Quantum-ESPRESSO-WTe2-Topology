@@ -1,14 +1,14 @@
-nk1 = 10
-nk2 = 10
-nk3 = 1
+import sys
+
+# Hardcoded for 12 x 6 x 1
+nk1, nk2, nk3 = 12, 6, 1
 
 print("begin kpoints")
-for i in range(nk1):
-    for j in range(nk2):
-        for k in range(nk3):
-            # Wannier90 usually expects fractional coordinates 0..1
-            kx = i / nk1
-            ky = j / nk2
-            kz = k / nk3 # usually 0 if nk3=1
-            print(f"{kx:.6f} {ky:.6f} {kz:.6f}")
+for k in range(nk3):       # Z (Slowest)
+    for j in range(nk2):   # Y (Middle)
+        for i in range(nk1): # X (Fastest)
+             kx = i / nk1
+             ky = j / nk2
+             kz = k / nk3 if nk3 > 1 else 0.0
+             print(f"{kx:.6f} {ky:.6f} {kz:.6f}")
 print("end kpoints")

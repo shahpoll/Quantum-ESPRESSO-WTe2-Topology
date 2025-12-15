@@ -1,0 +1,35 @@
+# Large Output Files
+*.wout
+*.wpout
+*.save
+*.hub
+*.amn
+*.mmn
+*.eig
+*.chk
+*.nnkp
+*.wfc
+*.restart
+
+# Simulations Logs (Keep summary logs, ignore massive ones if any)
+# keeping logs for now as they are useful for this project history context
+# *.log 
+
+# Temporary Directories
+tmp/
+CRASH/
+
+# Binaries/Executables if any local ones (not scripts)
+# keeping scripts
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+.env
+
+# PDOS massive files (keep plots, ignore raw data if huge)
+# wte2.pdos*

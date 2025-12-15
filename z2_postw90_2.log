@@ -1,0 +1,3 @@
+nohup: ignoring input
+ Must specify one or more Fermi levels when berry=true
+Error: examine the output/error file for details

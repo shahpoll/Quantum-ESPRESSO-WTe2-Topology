@@ -14,7 +14,10 @@ We successfully relaxed the monolayer structure using a robust Variable-Cell Rel
 - **Final Energy:** -2982.40 Ry
 - **Lattice Parameters:** a = 3.51 Å, b = 6.32 Å
 - **Symmetry:** Preserved `P2_1/m` (Inversion Symmetry maintained).
-- **Visualization:** A dependency-free SVG visualization (`wte2_structure.svg`) is included in `Final_Results/01_Geometry`. This file can be viewed in any web browser.
+- **Visualization:** 
+  - `wte2_structure.svg`: Crystal structure (Zigzag Chains).
+  - `convergence_plot.svg`: Energy minimization history.
+  - *Note:* Both are zero-dependency SVGs viewable in any browser.
 
 ### 2. Computational Benchmarking (The Hardware Wall)
 A significant portion of this study focused on defining the hardware requirements for heavy-fermion topological simulations.

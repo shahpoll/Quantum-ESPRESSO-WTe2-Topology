@@ -1,0 +1,17 @@
+nohup: ignoring input
+GOD MODE: Final Wannier Execution (Skipping NSCF)
+2. Running wannier90 -pp...
+ Error: Did not find the cell information in the input file
+Error: examine the output/error file for details
+W90 -pp Done.
+3. Running pw2wannier90...
+Warning: ieee_invalid is signaling
+Warning: ieee_divide_by_zero is signaling
+Warning: ieee_inexact is signaling
+FORTRAN STOP
+PW2WAN Done.
+4. Running wannier90...
+ dis_windows: Energy window contains fewer states than number of target WFs
+Error: examine the output/error file for details
+Wannier Done.
+WANNIER COMPLETION SUCCESS

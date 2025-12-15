@@ -1,0 +1,20 @@
+nohup: ignoring input
+GOD MODE: Final Wannier Execution (Skipping NSCF)
+2. Running wannier90 -pp...
+W90 -pp Done.
+3. Running pw2wannier90...
+FIO-F-204/CLOSE/unit=10/illegal use of a read-only file.
+ File name = './tmp/wte2.wfc1',    unformatted, direct access   record = 72
+ In source file /home/shahnoor/qe-7.4.1/PP/src/stop_pp.f90, at line number 22
+--------------------------------------------------------------------------
+Primary job  terminated normally, but 1 process returned
+a non-zero exit code. Per user-direction, the job has been aborted.
+--------------------------------------------------------------------------
+--------------------------------------------------------------------------
+mpirun detected that one or more processes exited with non-zero status, thus causing
+the job to be terminated. The first process to do so was:
+
+  Process name: [[42582,1],0]
+  Exit code:    127
+--------------------------------------------------------------------------
+PW2WAN Failed

@@ -1,0 +1,30 @@
+nohup: ignoring input
+GOD MODE ACTIVATED: Running on RTX 4090 + 57GB Mem
+Sun Dec 14 03:38:45 PM EST 2025
+1. SCF - SKIPPING (Already Done)
+2. Starting Parity Check (Bands)...
+Warning: ieee_invalid is signaling
+Warning: ieee_divide_by_zero is signaling
+Warning: ieee_inexact is signaling
+FORTRAN STOP
+Bands Done.
+3. Starting NSCF...
+Warning: ieee_invalid is signaling
+Warning: ieee_divide_by_zero is signaling
+Warning: ieee_inexact is signaling
+FORTRAN STOP
+NSCF Done.
+4. Starting Wannier90...
+--------------------------------------------------------------------------
+MPI_ABORT was invoked on rank 0 in communicator MPI_COMM_WORLD
+with errorcode 1.
+
+NOTE: invoking MPI_ABORT causes Open MPI to kill all MPI processes.
+You may or may not see output from other processes, depending on
+exactly when Open MPI kills them.
+--------------------------------------------------------------------------
+ No wte2.eig file found. Needed for disentanglement
+Error: examine the output/error file for details
+Wannier90 Done.
+GOD MODE COMPLETE
+Sun Dec 14 03:42:49 PM EST 2025

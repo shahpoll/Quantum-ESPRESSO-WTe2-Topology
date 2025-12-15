@@ -20,14 +20,14 @@
     nbnd = 56
 /
 &ELECTRONS
-    startingwfc = 'file'
+    startingwfc = 'atomic'
     startingpot = 'file'
     mixing_beta = 0.05
     mixing_ndim = 8
     mixing_mode = 'plain'
-    conv_thr = 1.0d-8
-    diagonalization = 'cg'
-    diago_cg_maxiter = 100
+    conv_thr = 1.0d-6
+    diagonalization = 'david'
+    diago_david_ndim = 4
     electron_maxstep = 100
 /
 ATOMIC_SPECIES

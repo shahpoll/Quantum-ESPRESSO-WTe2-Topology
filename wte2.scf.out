@@ -1,5 +1,5 @@
 
-     Program PWSCF v.7.4.1 starts on 14Dec2025 at  7:59:40 
+     Program PWSCF v.7.4.1 starts on 14Dec2025 at 12:43:30 
 
      This program is part of the open-source Quantum ESPRESSO suite
      for quantum simulation of materials; please cite
@@ -15,7 +15,7 @@
      Threads/MPI process:                     2
 
      MPI processes distributed on     1 nodes
-     14988 MiB available memory on the printing compute node when the environment starts
+     14715 MiB available memory on the printing compute node when the environment starts
  
      Waiting for input...
      Reading input from standard input
@@ -36,7 +36,7 @@
      G-vector sticks info
      --------------------
      sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
-     Sum        1885    1511    431               261853   187389   28709
+     Sum        4531    1511    431               973529   187389   28709
  
      Using Slab Decomposition
  
@@ -48,9 +48,9 @@
      number of atoms/cell      =            6
      number of atomic types    =            2
      number of electrons       =        52.00
-     number of Kohn-Sham states=           56
+     number of Kohn-Sham states=           64
      kinetic-energy cutoff     =      60.0000  Ry
-     charge density cutoff     =     300.0000  Ry
+     charge density cutoff     =     720.0000  Ry
      scf convergence threshold =      1.0E-08
      mixing beta               =       0.0500
      number of iterations used =            8  local-TF  mixing
@@ -165,974 +165,1197 @@
         k(   27) = (  -0.5000000   0.1840162   0.0000000), wk =   0.0277778
         k(   28) = (  -0.5000000  -0.2760242   0.0000000), wk =   0.0138889
 
-     Dense  grid:   261853 G-vectors     FFT dimensions: (  40,  72, 216)
+     Dense  grid:   973529 G-vectors     FFT dimensions: (  60, 108, 324)
 
      Smooth grid:   187389 G-vectors     FFT dimensions: (  36,  60, 192)
 
-     Estimated max dynamical RAM per process >       4.12 GB
+     Estimated max dynamical RAM per process >      12.15 GB
 
      Initial potential from superposition of free atoms
 
      starting charge      51.9980, renormalised to      52.0000
 
-     negative rho (up, down):  1.312E-03 0.000E+00
+     negative rho (up, down):  1.963E-04 0.000E+00
      Starting wfcs are   84 atomic wfcs
      Checking if some PAW data can be deallocated... 
 
-     total cpu time spent up to now is        5.9 secs
+     total cpu time spent up to now is        7.4 secs
 
-     per-process dynamical memory:  1740.2 Mb
+     per-process dynamical memory:  2520.5 Mb
 
      Self-consistent Calculation
 
      iteration #  1     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  1.00E-02,  avg # of iterations =  2.4
+     ethr =  1.00E-02,  avg # of iterations =  2.7
 
-     negative rho (up, down):  1.471E-03 0.000E+00
+     negative rho (up, down):  1.668E-04 0.000E+00
 
-     total cpu time spent up to now is       37.9 secs
+     total cpu time spent up to now is       48.4 secs
 
-     total energy              =   -2982.41292078 Ry
-     estimated scf accuracy    <       1.78748002 Ry
+     total energy              =   -2982.41194876 Ry
+     estimated scf accuracy    <       1.78589855 Ry
 
      iteration #  2     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  3.44E-03,  avg # of iterations =  3.9
+     ethr =  3.43E-03,  avg # of iterations =  3.8
 
-     negative rho (up, down):  8.258E-03 0.000E+00
+     negative rho (up, down):  4.915E-03 0.000E+00
 
-     total cpu time spent up to now is       83.3 secs
+     total cpu time spent up to now is       98.3 secs
 
-     total energy              =   -2982.95116919 Ry
-     estimated scf accuracy    <       1.98284670 Ry
+     total energy              =   -2982.94704268 Ry
+     estimated scf accuracy    <       1.92225348 Ry
 
      iteration #  3     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  3.44E-03,  avg # of iterations =  3.0
-     Minimization algorithm failed to find Fermi energy: reverting to bisection
-     Possible cause: smearing is larger than the electronic band-gap.
+     ethr =  3.43E-03,  avg # of iterations =  3.0
 
-     negative rho (up, down):  7.279E-02 0.000E+00
+     negative rho (up, down):  8.156E-03 0.000E+00
 
-     total cpu time spent up to now is      118.5 secs
+     total cpu time spent up to now is      137.8 secs
 
-     total energy              =   -2983.14861362 Ry
-     estimated scf accuracy    <       2.05688161 Ry
+     total energy              =   -2983.34960310 Ry
+     estimated scf accuracy    <       1.93969756 Ry
 
      iteration #  4     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  3.44E-03,  avg # of iterations =  3.0
+     ethr =  3.43E-03,  avg # of iterations =  3.0
 
-     negative rho (up, down):  1.272E+00 0.000E+00
+     negative rho (up, down):  3.346E-01 0.000E+00
 
-     total cpu time spent up to now is      153.3 secs
+     total cpu time spent up to now is      177.1 secs
 
-     total energy              =   -2982.30476115 Ry
-     estimated scf accuracy    <       1.59647805 Ry
+     total energy              =   -2983.19455867 Ry
+     estimated scf accuracy    <       1.93528583 Ry
 
      iteration #  5     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  1 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     ethr =  3.07E-03,  avg # of iterations =  7.4
+     ethr =  3.43E-03,  avg # of iterations =  3.0
 
-     negative rho (up, down):  1.016E+01 0.000E+00
+     negative rho (up, down):  6.311E-01 0.000E+00
 
-     total cpu time spent up to now is      240.0 secs
+     total cpu time spent up to now is      216.3 secs
 
-     total energy              =   -2893.80362137 Ry
-     estimated scf accuracy    <  131485.28775656 Ry
+     total energy              =   -2983.18309216 Ry
+     estimated scf accuracy    <       2.00620240 Ry
 
      iteration #  6     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  4 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     ethr =  3.07E-03,  avg # of iterations = 14.6
+     ethr =  3.43E-03,  avg # of iterations =  3.0
 
-     negative rho (up, down):  1.048E+01 0.000E+00
+     negative rho (up, down):  3.453E+00 0.000E+00
 
-     total cpu time spent up to now is      409.5 secs
+     total cpu time spent up to now is      255.9 secs
 
-     total energy              =   -2893.64209992 Ry
-     estimated scf accuracy    <  342617.89364937 Ry
+     total energy              =   -2982.42546998 Ry
+     estimated scf accuracy    <       5.29479599 Ry
 
      iteration #  7     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     ethr =  3.07E-03,  avg # of iterations =  7.8
+     ethr =  3.43E-03,  avg # of iterations =  6.6
 
-     negative rho (up, down):  4.320E+00 0.000E+00
+     negative rho (up, down):  2.037E+01 0.000E+00
 
-     total cpu time spent up to now is      501.5 secs
+     total cpu time spent up to now is      343.6 secs
 
-     total energy              =   -2980.17268122 Ry
-     estimated scf accuracy    <  137828.94168487 Ry
+     total energy              =   -2806.97599391 Ry
+     estimated scf accuracy    <  373677.80359028 Ry
 
      iteration #  8     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     ethr =  3.07E-03,  avg # of iterations =  8.4
+     ethr =  3.43E-03,  avg # of iterations = 12.7
 
-     negative rho (up, down):  1.440E+01 0.000E+00
+     negative rho (up, down):  1.928E+01 0.000E+00
 
-     total cpu time spent up to now is      600.0 secs
+     total cpu time spent up to now is      515.3 secs
 
-     total energy              =   -2775.97756812 Ry
-     estimated scf accuracy    <  261187.03196480 Ry
+     total energy              =   -2509.59302933 Ry
+     estimated scf accuracy    <  718581.07581258 Ry
 
      iteration #  9     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  5 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     ethr =  3.07E-03,  avg # of iterations =  9.7
+     ethr =  3.43E-03,  avg # of iterations = 10.5
 
-     negative rho (up, down):  6.856E+00 0.000E+00
+     negative rho (up, down):  2.104E+01 0.000E+00
 
-     total cpu time spent up to now is      712.3 secs
+     total cpu time spent up to now is      656.6 secs
 
-     total energy              =   -2770.22832853 Ry
-     estimated scf accuracy    <  468759.24846438 Ry
+     total energy              =   -2359.59249509 Ry
+     estimated scf accuracy    <  919871.16924222 Ry
 
      iteration # 10     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     ethr =  3.07E-03,  avg # of iterations =  5.4
+     ethr =  3.43E-03,  avg # of iterations =  6.9
 
-     negative rho (up, down):  1.142E+01 0.000E+00
+     negative rho (up, down):  1.782E+01 0.000E+00
 
-     total cpu time spent up to now is      775.0 secs
+     total cpu time spent up to now is      747.8 secs
 
-     total energy              =   -2753.50400409 Ry
-     estimated scf accuracy    <  380690.95419081 Ry
+     total energy              =   -2393.01673251 Ry
+     estimated scf accuracy    <  881245.37505791 Ry
 
      iteration # 11     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  4 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     ethr =  3.07E-03,  avg # of iterations =  5.4
+     ethr =  3.43E-03,  avg # of iterations =  7.1
 
-     negative rho (up, down):  8.885E+00 0.000E+00
+     negative rho (up, down):  1.853E+01 0.000E+00
 
-     total cpu time spent up to now is      837.2 secs
+     total cpu time spent up to now is      842.0 secs
 
-     total energy              =   -2750.75244470 Ry
-     estimated scf accuracy    <  458149.72745319 Ry
+     total energy              =   -2608.57505584 Ry
+     estimated scf accuracy    <  911412.96941467 Ry
 
      iteration # 12     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  3 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     ethr =  3.07E-03,  avg # of iterations =  5.1
+     ethr =  3.43E-03,  avg # of iterations =  6.0
 
-     negative rho (up, down):  6.599E+00 0.000E+00
+     negative rho (up, down):  3.256E+01 0.000E+00
 
-     total cpu time spent up to now is      896.1 secs
+     total cpu time spent up to now is      920.6 secs
 
-     total energy              =   -2905.64539249 Ry
-     estimated scf accuracy    <  319728.91478685 Ry
+     total energy              =   -2824.91428460 Ry
+     estimated scf accuracy    <  703308.93435432 Ry
 
      iteration # 13     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     ethr =  3.07E-03,  avg # of iterations =  8.5
+     ethr =  3.43E-03,  avg # of iterations = 10.3
 
-     negative rho (up, down):  6.193E+00 0.000E+00
+     negative rho (up, down):  3.136E+01 0.000E+00
 
-     total cpu time spent up to now is      997.3 secs
+     total cpu time spent up to now is     1059.2 secs
 
-     total energy              =   -2981.52113021 Ry
-     estimated scf accuracy    <      16.05197232 Ry
+     total energy              =   -2883.51204899 Ry
+     estimated scf accuracy    <  278543.01701668 Ry
 
      iteration # 14     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  3.07E-03,  avg # of iterations =  3.8
+     ethr =  3.43E-03,  avg # of iterations = 10.7
 
-     negative rho (up, down):  5.764E+00 0.000E+00
+     negative rho (up, down):  5.946E+01 0.000E+00
 
-     total cpu time spent up to now is     1042.0 secs
+     total cpu time spent up to now is     1202.4 secs
 
-     total energy              =   -2982.09220543 Ry
-     estimated scf accuracy    <       4.56366202 Ry
+     total energy              =   -3003.63519821 Ry
+     estimated scf accuracy    <  778694.14626159 Ry
 
      iteration # 15     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  3.07E-03,  avg # of iterations =  3.4
+     ethr =  3.43E-03,  avg # of iterations =  6.0
 
-     negative rho (up, down):  5.409E+00 0.000E+00
+     negative rho (up, down):  9.658E+01 0.000E+00
 
-     total cpu time spent up to now is     1081.6 secs
+     total cpu time spent up to now is     1282.6 secs
 
-     total energy              =   -2981.93062937 Ry
-     estimated scf accuracy    <       3.74018413 Ry
+     total energy              =   -1664.56106164 Ry
+     estimated scf accuracy    <  849315.68333480 Ry
 
      iteration # 16     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  3.07E-03,  avg # of iterations =  3.4
+     ethr =  3.43E-03,  avg # of iterations =  9.6
 
-     negative rho (up, down):  5.024E+00 0.000E+00
+     negative rho (up, down):  4.789E+01 0.000E+00
 
-     total cpu time spent up to now is     1121.0 secs
+     total cpu time spent up to now is     1409.8 secs
 
-     total energy              =   -2982.05965332 Ry
-     estimated scf accuracy    <       4.53957907 Ry
+     total energy              =   -2162.28442443 Ry
+     estimated scf accuracy    < 1017964.89113070 Ry
 
      iteration # 17     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  3.07E-03,  avg # of iterations =  3.5
+     ethr =  3.43E-03,  avg # of iterations =  5.0
 
-     negative rho (up, down):  4.557E+00 0.000E+00
+     negative rho (up, down):  1.744E+01 0.000E+00
 
-     total cpu time spent up to now is     1161.9 secs
+     total cpu time spent up to now is     1475.5 secs
 
-     total energy              =   -2982.31390740 Ry
-     estimated scf accuracy    <       7.41142161 Ry
+     total energy              =   -2886.22647857 Ry
+     estimated scf accuracy    <  951878.51758006 Ry
 
      iteration # 18     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  3.07E-03,  avg # of iterations =  3.1
+     ethr =  3.43E-03,  avg # of iterations =  9.1
 
-     negative rho (up, down):  4.322E+00 0.000E+00
+     negative rho (up, down):  1.217E+01 0.000E+00
 
-     total cpu time spent up to now is     1198.0 secs
+     total cpu time spent up to now is     1597.2 secs
 
-     total energy              =   -2982.31060682 Ry
-     estimated scf accuracy    <       8.81637703 Ry
+     total energy              =   -2823.10722103 Ry
+     estimated scf accuracy    <  476300.23232027 Ry
 
      iteration # 19     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  3.07E-03,  avg # of iterations =  3.0
+     ethr =  3.43E-03,  avg # of iterations =  8.7
 
-     negative rho (up, down):  4.152E+00 0.000E+00
+     negative rho (up, down):  1.795E+01 0.000E+00
 
-     total cpu time spent up to now is     1233.1 secs
+     total cpu time spent up to now is     1713.9 secs
 
-     total energy              =   -2982.31279707 Ry
-     estimated scf accuracy    <       6.68412692 Ry
+     total energy              =   -2848.06808202 Ry
+     estimated scf accuracy    <  465919.38168566 Ry
 
      iteration # 20     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  3.07E-03,  avg # of iterations =  3.1
+     ethr =  3.43E-03,  avg # of iterations =  7.6
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
 
-     negative rho (up, down):  3.885E+00 0.000E+00
+     negative rho (up, down):  1.601E+01 0.000E+00
 
-     total cpu time spent up to now is     1269.5 secs
+     total cpu time spent up to now is     1815.8 secs
 
-     total energy              =   -2982.34336689 Ry
-     estimated scf accuracy    <       1.29021473 Ry
+     total energy              =   -2826.43107054 Ry
+     estimated scf accuracy    <  461816.36047574 Ry
 
      iteration # 21     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  2.48E-03,  avg # of iterations =  3.1
+     ethr =  3.43E-03,  avg # of iterations =  8.9
 
-     negative rho (up, down):  3.556E+00 0.000E+00
+     negative rho (up, down):  1.262E+01 0.000E+00
 
-     total cpu time spent up to now is     1305.7 secs
+     total cpu time spent up to now is     1935.7 secs
 
-     total energy              =   -2982.37514711 Ry
-     estimated scf accuracy    <       0.86713608 Ry
+     total energy              =   -2900.56082218 Ry
+     estimated scf accuracy    <  287175.82659991 Ry
 
      iteration # 22     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  1.67E-03,  avg # of iterations =  3.1
+     ethr =  3.43E-03,  avg # of iterations =  8.2
 
-     negative rho (up, down):  3.344E+00 0.000E+00
+     negative rho (up, down):  2.284E+01 0.000E+00
 
-     total cpu time spent up to now is     1341.4 secs
+     total cpu time spent up to now is     2046.2 secs
 
-     total energy              =   -2982.39539276 Ry
-     estimated scf accuracy    <       0.86011516 Ry
+     total energy              =   -2954.37926021 Ry
+     estimated scf accuracy    <  124694.71510972 Ry
 
      iteration # 23     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  1.65E-03,  avg # of iterations =  3.0
+     ethr =  3.43E-03,  avg # of iterations =  8.0
 
-     negative rho (up, down):  3.139E+00 0.000E+00
+     negative rho (up, down):  2.170E+01 0.000E+00
 
-     total cpu time spent up to now is     1376.7 secs
+     total cpu time spent up to now is     2154.2 secs
 
-     total energy              =   -2982.42350948 Ry
-     estimated scf accuracy    <       0.86050227 Ry
+     total energy              =   -2980.69018155 Ry
+     estimated scf accuracy    <     749.01837833 Ry
 
      iteration # 24     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  1.65E-03,  avg # of iterations =  3.0
+     ethr =  3.43E-03,  avg # of iterations =  8.5
 
-     negative rho (up, down):  3.020E+00 0.000E+00
+     negative rho (up, down):  1.541E+01 0.000E+00
 
-     total cpu time spent up to now is     1411.6 secs
+     total cpu time spent up to now is     2268.6 secs
 
-     total energy              =   -2982.45631623 Ry
-     estimated scf accuracy    <       0.87694896 Ry
+     total energy              =   -2829.42757161 Ry
+     estimated scf accuracy    <  528721.37649725 Ry
 
      iteration # 25     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  1.65E-03,  avg # of iterations =  3.0
+     ethr =  3.43E-03,  avg # of iterations =  9.9
 
-     negative rho (up, down):  2.920E+00 0.000E+00
+     negative rho (up, down):  1.534E+01 0.000E+00
 
-     total cpu time spent up to now is     1446.3 secs
+     total cpu time spent up to now is     2402.2 secs
 
-     total energy              =   -2982.45386045 Ry
-     estimated scf accuracy    <       0.80177555 Ry
+     total energy              =   -2864.25467360 Ry
+     estimated scf accuracy    <  362104.52182160 Ry
 
      iteration # 26     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  1.54E-03,  avg # of iterations =  3.0
+     ethr =  3.43E-03,  avg # of iterations =  7.4
 
-     negative rho (up, down):  2.808E+00 0.000E+00
+     negative rho (up, down):  9.747E+00 0.000E+00
 
-     total cpu time spent up to now is     1481.5 secs
+     total cpu time spent up to now is     2501.5 secs
 
-     total energy              =   -2982.48484121 Ry
-     estimated scf accuracy    <       0.63316405 Ry
+     total energy              =   -2895.99883383 Ry
+     estimated scf accuracy    <  342566.40659121 Ry
 
      iteration # 27     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  1.22E-03,  avg # of iterations =  3.1
+     ethr =  3.43E-03,  avg # of iterations =  7.4
 
-     negative rho (up, down):  2.673E+00 0.000E+00
+     negative rho (up, down):  9.441E+00 0.000E+00
 
-     total cpu time spent up to now is     1517.6 secs
+     total cpu time spent up to now is     2600.1 secs
 
-     total energy              =   -2982.52479220 Ry
-     estimated scf accuracy    <       0.55858268 Ry
+     total energy              =   -2948.68155142 Ry
+     estimated scf accuracy    <  129622.48806386 Ry
 
      iteration # 28     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  1.07E-03,  avg # of iterations =  3.0
+     ethr =  3.43E-03,  avg # of iterations =  6.1
 
-     negative rho (up, down):  2.496E+00 0.000E+00
+     negative rho (up, down):  6.322E+00 0.000E+00
 
-     total cpu time spent up to now is     1553.0 secs
+     total cpu time spent up to now is     2681.8 secs
 
-     total energy              =   -2982.57922263 Ry
-     estimated scf accuracy    <       0.46662854 Ry
+     total energy              =   -2949.59022183 Ry
+     estimated scf accuracy    <  128554.57903911 Ry
 
      iteration # 29     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  8.97E-04,  avg # of iterations =  3.1
+     ethr =  3.43E-03,  avg # of iterations =  5.4
 
-     negative rho (up, down):  2.527E+00 0.000E+00
+     negative rho (up, down):  9.718E+00 0.000E+00
 
-     total cpu time spent up to now is     1588.9 secs
+     total cpu time spent up to now is     2753.5 secs
 
-     total energy              =   -2982.61740778 Ry
-     estimated scf accuracy    <       0.33208689 Ry
+     total energy              =   -2921.50914448 Ry
+     estimated scf accuracy    <  154098.13538681 Ry
 
      iteration # 30     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  1 eigenvalues not converged
-     ethr =  6.39E-04,  avg # of iterations =  3.5
+     ethr =  3.43E-03,  avg # of iterations =  5.8
 
-     negative rho (up, down):  2.288E+00 0.000E+00
+     negative rho (up, down):  7.989E+00 0.000E+00
 
-     total cpu time spent up to now is     1629.7 secs
+     total cpu time spent up to now is     2831.3 secs
 
-     total energy              =   -2982.59423188 Ry
-     estimated scf accuracy    <       0.50451857 Ry
+     total energy              =   -2869.88026233 Ry
+     estimated scf accuracy    <  321291.52480332 Ry
 
      iteration # 31     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     ethr =  6.39E-04,  avg # of iterations =  3.7
+     ethr =  3.43E-03,  avg # of iterations =  6.6
 
-     negative rho (up, down):  2.088E+00 0.000E+00
+     negative rho (up, down):  1.528E+01 0.000E+00
 
-     total cpu time spent up to now is     1673.1 secs
+     total cpu time spent up to now is     2919.7 secs
 
-     total energy              =   -2982.58877586 Ry
-     estimated scf accuracy    <       0.15127214 Ry
+     total energy              =   -2903.38885464 Ry
+     estimated scf accuracy    <  277034.67366181 Ry
 
      iteration # 32     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     ethr =  2.91E-04,  avg # of iterations =  5.0
+     ethr =  3.43E-03,  avg # of iterations =  6.1
 
-     negative rho (up, down):  2.028E+00 0.000E+00
+     negative rho (up, down):  1.856E+01 0.000E+00
 
-     total cpu time spent up to now is     1731.8 secs
+     total cpu time spent up to now is     3001.0 secs
 
-     total energy              =   -2982.64296451 Ry
-     estimated scf accuracy    <       0.17998904 Ry
+     total energy              =   -2918.79174695 Ry
+     estimated scf accuracy    <  219319.01406086 Ry
 
      iteration # 33     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     ethr =  2.91E-04,  avg # of iterations =  4.2
+     ethr =  3.43E-03,  avg # of iterations =  6.1
 
-     negative rho (up, down):  1.988E+00 0.000E+00
+     negative rho (up, down):  1.827E+01 0.000E+00
 
-     total cpu time spent up to now is     1781.6 secs
+     total cpu time spent up to now is     3083.3 secs
 
-     total energy              =   -2982.69617374 Ry
-     estimated scf accuracy    <       0.47451124 Ry
+     total energy              =   -2941.13632331 Ry
+     estimated scf accuracy    <  107424.53548320 Ry
 
      iteration # 34     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  1 eigenvalues not converged
-     ethr =  2.91E-04,  avg # of iterations =  3.4
+     ethr =  3.43E-03,  avg # of iterations =  6.4
 
-     negative rho (up, down):  1.898E+00 0.000E+00
+     negative rho (up, down):  2.006E+01 0.000E+00
 
-     total cpu time spent up to now is     1821.7 secs
+     total cpu time spent up to now is     3169.4 secs
 
-     total energy              =   -2982.72435087 Ry
-     estimated scf accuracy    <       0.46120478 Ry
+     total energy              =   -2834.39074264 Ry
+     estimated scf accuracy    <  241763.14106419 Ry
 
      iteration # 35     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  2.91E-04,  avg # of iterations =  3.1
+     ethr =  3.43E-03,  avg # of iterations =  8.0
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
 
-     negative rho (up, down):  1.944E+00 0.000E+00
+     negative rho (up, down):  1.363E+01 0.000E+00
 
-     total cpu time spent up to now is     1858.0 secs
+     total cpu time spent up to now is     3277.6 secs
 
-     total energy              =   -2982.74889765 Ry
-     estimated scf accuracy    <       0.53787712 Ry
+     total energy              =   -2670.78875402 Ry
+     estimated scf accuracy    <  756839.38051128 Ry
 
      iteration # 36     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  1 eigenvalues not converged
-     ethr =  2.91E-04,  avg # of iterations =  3.5
+     ethr =  3.43E-03,  avg # of iterations =  8.6
 
-     negative rho (up, down):  1.966E+00 0.000E+00
+     negative rho (up, down):  9.978E+00 0.000E+00
 
-     total cpu time spent up to now is     1898.9 secs
+     total cpu time spent up to now is     3392.9 secs
 
-     total energy              =   -2982.76654089 Ry
-     estimated scf accuracy    <       0.25018915 Ry
+     total energy              =   -2749.94747842 Ry
+     estimated scf accuracy    <  522291.11819541 Ry
 
      iteration # 37     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  1 eigenvalues not converged
-     ethr =  2.91E-04,  avg # of iterations =  3.9
+     ethr =  3.43E-03,  avg # of iterations =  7.8
 
-     negative rho (up, down):  1.739E+00 0.000E+00
+     negative rho (up, down):  1.273E+01 0.000E+00
 
-     total cpu time spent up to now is     1944.1 secs
+     total cpu time spent up to now is     3498.2 secs
 
-     total energy              =   -2982.72016837 Ry
-     estimated scf accuracy    <       1.42167933 Ry
+     total energy              =   -2769.54282909 Ry
+     estimated scf accuracy    <  453324.74938812 Ry
 
      iteration # 38     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  2.91E-04,  avg # of iterations =  3.7
+     ethr =  3.43E-03,  avg # of iterations =  6.2
 
-     negative rho (up, down):  1.650E+00 0.000E+00
+     negative rho (up, down):  9.461E+00 0.000E+00
 
-     total cpu time spent up to now is     1987.5 secs
+     total cpu time spent up to now is     3581.1 secs
 
-     total energy              =   -2982.75266803 Ry
-     estimated scf accuracy    <       0.29445530 Ry
+     total energy              =   -2821.02498833 Ry
+     estimated scf accuracy    <  370008.94379590 Ry
 
      iteration # 39     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  1 eigenvalues not converged
-     ethr =  2.91E-04,  avg # of iterations =  3.6
+     ethr =  3.43E-03,  avg # of iterations =  5.6
 
-     negative rho (up, down):  1.590E+00 0.000E+00
+     negative rho (up, down):  1.320E+01 0.000E+00
 
-     total cpu time spent up to now is     2029.9 secs
+     total cpu time spent up to now is     3655.9 secs
 
-     total energy              =   -2982.79477184 Ry
-     estimated scf accuracy    <       0.79781923 Ry
+     total energy              =   -2812.20940688 Ry
+     estimated scf accuracy    <  404265.72182406 Ry
 
      iteration # 40     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     ethr =  2.91E-04,  avg # of iterations =  3.2
+     ethr =  3.43E-03,  avg # of iterations =  5.3
 
-     negative rho (up, down):  1.593E+00 0.000E+00
+     negative rho (up, down):  9.078E+00 0.000E+00
 
-     total cpu time spent up to now is     2066.6 secs
+     total cpu time spent up to now is     3725.7 secs
 
-     total energy              =   -2982.81241214 Ry
-     estimated scf accuracy    <       0.86553793 Ry
+     total energy              =   -2815.27236508 Ry
+     estimated scf accuracy    <  378129.19186102 Ry
 
      iteration # 41     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  2.91E-04,  avg # of iterations =  3.0
+     ethr =  3.43E-03,  avg # of iterations =  5.2
 
-     negative rho (up, down):  1.640E+00 0.000E+00
+     negative rho (up, down):  1.347E+01 0.000E+00
 
-     total cpu time spent up to now is     2102.0 secs
+     total cpu time spent up to now is     3794.1 secs
 
-     total energy              =   -2982.81747294 Ry
-     estimated scf accuracy    <       0.80479076 Ry
+     total energy              =   -2807.00436153 Ry
+     estimated scf accuracy    <  406823.35111863 Ry
 
      iteration # 42     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  2.91E-04,  avg # of iterations =  3.1
+     ethr =  3.43E-03,  avg # of iterations =  5.3
 
-     negative rho (up, down):  1.511E+00 0.000E+00
+     negative rho (up, down):  8.680E+00 0.000E+00
 
-     total cpu time spent up to now is     2137.8 secs
+     total cpu time spent up to now is     3864.9 secs
 
-     total energy              =   -2982.82293092 Ry
-     estimated scf accuracy    <       0.54697674 Ry
+     total energy              =   -2800.21164397 Ry
+     estimated scf accuracy    <  380360.85877988 Ry
 
      iteration # 43     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  2.91E-04,  avg # of iterations =  3.1
+     ethr =  3.43E-03,  avg # of iterations =  5.0
 
-     negative rho (up, down):  1.480E+00 0.000E+00
+     negative rho (up, down):  1.413E+01 0.000E+00
 
-     total cpu time spent up to now is     2173.5 secs
+     total cpu time spent up to now is     3930.6 secs
 
-     total energy              =   -2982.83679991 Ry
-     estimated scf accuracy    <       0.64980917 Ry
+     total energy              =   -2775.61799014 Ry
+     estimated scf accuracy    <  426302.30352892 Ry
 
      iteration # 44     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  2.91E-04,  avg # of iterations =  3.0
+     ethr =  3.43E-03,  avg # of iterations =  5.0
 
-     negative rho (up, down):  1.635E+00 0.000E+00
+     negative rho (up, down):  8.001E+00 0.000E+00
 
-     total cpu time spent up to now is     2208.7 secs
+     total cpu time spent up to now is     3996.6 secs
 
-     total energy              =   -2982.86080550 Ry
-     estimated scf accuracy    <       0.74459948 Ry
+     total energy              =   -2829.73978072 Ry
+     estimated scf accuracy    <  394754.62555216 Ry
 
      iteration # 45     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  2.91E-04,  avg # of iterations =  3.4
+     ethr =  3.43E-03,  avg # of iterations =  6.8
 
-     negative rho (up, down):  1.410E+00 0.000E+00
+     negative rho (up, down):  1.023E+01 0.000E+00
 
-     total cpu time spent up to now is     2248.1 secs
+     total cpu time spent up to now is     4086.9 secs
 
-     total energy              =   -2982.87004480 Ry
-     estimated scf accuracy    <       1.24678758 Ry
+     total energy              =   -2883.46577071 Ry
+     estimated scf accuracy    <  204838.52045352 Ry
 
      iteration # 46     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  1 eigenvalues not converged
-     ethr =  2.91E-04,  avg # of iterations =  3.5
+     ethr =  3.43E-03,  avg # of iterations =  4.6
 
-     negative rho (up, down):  1.308E+00 0.000E+00
+     negative rho (up, down):  7.715E+00 0.000E+00
 
-     total cpu time spent up to now is     2289.2 secs
+     total cpu time spent up to now is     4146.5 secs
 
-     total energy              =   -2982.86899892 Ry
-     estimated scf accuracy    <       1.64548116 Ry
+     total energy              =   -2900.04228581 Ry
+     estimated scf accuracy    <  203299.47610934 Ry
 
      iteration # 47     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  2.91E-04,  avg # of iterations =  3.1
+     ethr =  3.43E-03,  avg # of iterations =  4.5
 
-     negative rho (up, down):  1.376E+00 0.000E+00
+     negative rho (up, down):  8.682E+00 0.000E+00
 
-     total cpu time spent up to now is     2325.7 secs
+     total cpu time spent up to now is     4205.7 secs
 
-     total energy              =   -2982.88156613 Ry
-     estimated scf accuracy    <       1.77644361 Ry
+     total energy              =   -2925.28906406 Ry
+     estimated scf accuracy    <  169805.47534989 Ry
 
      iteration # 48     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  2.91E-04,  avg # of iterations =  3.1
+     ethr =  3.43E-03,  avg # of iterations =  4.6
 
-     negative rho (up, down):  1.355E+00 0.000E+00
+     negative rho (up, down):  6.158E+00 0.000E+00
 
-     total cpu time spent up to now is     2361.2 secs
+     total cpu time spent up to now is     4266.6 secs
 
-     total energy              =   -2982.88531564 Ry
-     estimated scf accuracy    <       1.86935681 Ry
+     total energy              =   -2947.97517305 Ry
+     estimated scf accuracy    <  116031.75831973 Ry
 
      iteration # 49     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  2.91E-04,  avg # of iterations =  3.0
+     ethr =  3.43E-03,  avg # of iterations =  5.9
 
-     negative rho (up, down):  1.283E+00 0.000E+00
+     negative rho (up, down):  6.572E+00 0.000E+00
 
-     total cpu time spent up to now is     2396.6 secs
+     total cpu time spent up to now is     4345.1 secs
 
-     total energy              =   -2982.88449199 Ry
-     estimated scf accuracy    <       2.17939355 Ry
+     total energy              =   -2947.96532780 Ry
+     estimated scf accuracy    <   89673.48910862 Ry
 
      iteration # 50     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     ethr =  2.91E-04,  avg # of iterations =  3.0
+     ethr =  3.43E-03,  avg # of iterations =  6.6
 
-     negative rho (up, down):  1.715E+00 0.000E+00
+     negative rho (up, down):  6.794E+00 0.000E+00
 
-     total cpu time spent up to now is     2431.7 secs
+     total cpu time spent up to now is     4433.2 secs
 
-     total energy              =   -2982.78095402 Ry
-     estimated scf accuracy    <       2.33882731 Ry
+     total energy              =   -2927.00020001 Ry
+     estimated scf accuracy    <  130892.25437868 Ry
 
      iteration # 51     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     ethr =  2.91E-04,  avg # of iterations = 20.0
+     ethr =  3.43E-03,  avg # of iterations =  5.9
 
-     negative rho (up, down):  1.202E+01 0.000E+00
+     negative rho (up, down):  8.973E+00 0.000E+00
 
-     total cpu time spent up to now is     2660.6 secs
+     total cpu time spent up to now is     4511.3 secs
 
-     total energy              =   -2895.67997851 Ry
-     estimated scf accuracy    <  185082.76026424 Ry
+     total energy              =   -2898.13831730 Ry
+     estimated scf accuracy    <  233598.63255362 Ry
 
      iteration # 52     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     ethr =  2.91E-04,  avg # of iterations = 23.0
+     ethr =  3.43E-03,  avg # of iterations =  5.6
 
-     negative rho (up, down):  3.620E+00 0.000E+00
+     negative rho (up, down):  6.437E+00 0.000E+00
 
-     total cpu time spent up to now is     2925.9 secs
+     total cpu time spent up to now is     4586.3 secs
 
-     total energy              =   -2889.37407434 Ry
-     estimated scf accuracy    <  227664.32649091 Ry
+     total energy              =   -2947.94399189 Ry
+     estimated scf accuracy    <  153473.82102315 Ry
 
      iteration # 53     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  2 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     ethr =  2.91E-04,  avg # of iterations = 26.7
+     ethr =  3.43E-03,  avg # of iterations =  6.3
 
-     negative rho (up, down):  1.552E+01 0.000E+00
+     negative rho (up, down):  5.944E+00 0.000E+00
 
-     total cpu time spent up to now is     3231.2 secs
+     total cpu time spent up to now is     4671.1 secs
 
-     total energy              =   -2849.73234111 Ry
-     estimated scf accuracy    <  373431.71637093 Ry
+     total energy              =   -2982.23559653 Ry
+     estimated scf accuracy    <      96.14198533 Ry
 
      iteration # 54     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  5 eigenvalues not converged
-     c_bands:  4 eigenvalues not converged
-     c_bands:  3 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     ethr =  2.91E-04,  avg # of iterations = 14.9
+     ethr =  3.43E-03,  avg # of iterations =  3.7
 
-     negative rho (up, down):  4.645E+00 0.000E+00
+     negative rho (up, down):  5.509E+00 0.000E+00
 
-     total cpu time spent up to now is     3402.6 secs
+     total cpu time spent up to now is     4719.0 secs
 
-     total energy              =   -2925.62551497 Ry
-     estimated scf accuracy    <  415698.62497116 Ry
+     total energy              =   -2982.34229188 Ry
+     estimated scf accuracy    <      80.66118501 Ry
 
      iteration # 55     ecut=    60.00 Ry     beta= 0.05
      CG style diagonalization
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  6 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  9 eigenvalues not converged
-     c_bands:  7 eigenvalues not converged
-     c_bands:  2 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     c_bands:  8 eigenvalues not converged
-     c_bands: 10 eigenvalues not converged
-     c_bands:  1 eigenvalues not converged
-     ethr =  2.91E-04,  avg # of iterations = 25.8
+     ethr =  3.43E-03,  avg # of iterations =  4.0
 
- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
-     Error in routine efermig (1):
-     internal error, cannot bracket Ef
- %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+     negative rho (up, down):  5.256E+00 0.000E+00
 
-     stopping ...
+     total cpu time spent up to now is     4772.1 secs
+
+     total energy              =   -2963.01000983 Ry
+     estimated scf accuracy    <   75133.53683602 Ry
+
+     iteration # 56     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  4.5
+
+     negative rho (up, down):  4.914E+00 0.000E+00
+
+     total cpu time spent up to now is     4832.1 secs
+
+     total energy              =   -2981.86513857 Ry
+     estimated scf accuracy    <      32.14920890 Ry
+
+     iteration # 57     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.5
+
+     negative rho (up, down):  4.648E+00 0.000E+00
+
+     total cpu time spent up to now is     4878.5 secs
+
+     total energy              =   -2982.40294875 Ry
+     estimated scf accuracy    <      28.83028263 Ry
+
+     iteration # 58     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.1
+     Minimization algorithm failed to find Fermi energy: reverting to bisection
+     Possible cause: smearing is larger than the electronic band-gap.
+
+     negative rho (up, down):  4.430E+00 0.000E+00
+
+     total cpu time spent up to now is     4919.6 secs
+
+     total energy              =   -2982.32441822 Ry
+     estimated scf accuracy    <      22.23820242 Ry
+
+     iteration # 59     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.1
+
+     negative rho (up, down):  4.149E+00 0.000E+00
+
+     total cpu time spent up to now is     4959.5 secs
+
+     total energy              =   -2982.41476000 Ry
+     estimated scf accuracy    <      18.99106605 Ry
+
+     iteration # 60     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.963E+00 0.000E+00
+
+     total cpu time spent up to now is     4999.1 secs
+
+     total energy              =   -2982.43587088 Ry
+     estimated scf accuracy    <      15.96191569 Ry
+
+     iteration # 61     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.728E+00 0.000E+00
+
+     total cpu time spent up to now is     5038.3 secs
+
+     total energy              =   -2982.46906058 Ry
+     estimated scf accuracy    <      14.36455648 Ry
+
+     iteration # 62     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  3.552E+00 0.000E+00
+
+     total cpu time spent up to now is     5077.5 secs
+
+     total energy              =   -2982.27338477 Ry
+     estimated scf accuracy    <      13.26213536 Ry
+
+     iteration # 63     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.1
+
+     negative rho (up, down):  4.073E+00 0.000E+00
+
+     total cpu time spent up to now is     5117.6 secs
+
+     total energy              =   -2982.15711859 Ry
+     estimated scf accuracy    <       5.49097217 Ry
+
+     iteration # 64     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.8
+
+     negative rho (up, down):  1.170E+01 0.000E+00
+
+     total cpu time spent up to now is     5168.2 secs
+
+     total energy              =   -2921.94583839 Ry
+     estimated scf accuracy    <  148129.50412189 Ry
+
+     iteration # 65     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  6.0
+
+     negative rho (up, down):  4.502E+00 0.000E+00
+
+     total cpu time spent up to now is     5247.9 secs
+
+     total energy              =   -2933.72373464 Ry
+     estimated scf accuracy    <  186966.82936894 Ry
+
+     iteration # 66     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  7.0
+
+     negative rho (up, down):  5.161E+00 0.000E+00
+
+     total cpu time spent up to now is     5340.6 secs
+
+     total energy              =   -2932.49941732 Ry
+     estimated scf accuracy    <   85604.07762450 Ry
+
+     iteration # 67     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  7.6
+
+     negative rho (up, down):  1.268E+01 0.000E+00
+
+     total cpu time spent up to now is     5442.0 secs
+
+     total energy              =   -2885.55800378 Ry
+     estimated scf accuracy    <  311033.38178488 Ry
+
+     iteration # 68     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  6.9
+
+     negative rho (up, down):  9.922E+00 0.000E+00
+
+     total cpu time spent up to now is     5534.9 secs
+
+     total energy              =   -2940.53501984 Ry
+     estimated scf accuracy    <  173280.93924813 Ry
+
+     iteration # 69     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  7.4
+
+     negative rho (up, down):  5.910E+00 0.000E+00
+
+     total cpu time spent up to now is     5633.6 secs
+
+     total energy              =   -2909.36508882 Ry
+     estimated scf accuracy    <  219680.30806712 Ry
+
+     iteration # 70     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  6.5
+
+     negative rho (up, down):  7.506E+00 0.000E+00
+
+     total cpu time spent up to now is     5720.2 secs
+
+     total energy              =   -2919.63166617 Ry
+     estimated scf accuracy    <  155315.36186278 Ry
+
+     iteration # 71     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  5.2
+
+     negative rho (up, down):  5.648E+00 0.000E+00
+
+     total cpu time spent up to now is     5788.6 secs
+
+     total energy              =   -2927.87326663 Ry
+     estimated scf accuracy    <  158531.35524253 Ry
+
+     iteration # 72     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  4.8
+
+     negative rho (up, down):  7.922E+00 0.000E+00
+
+     total cpu time spent up to now is     5852.2 secs
+
+     total energy              =   -2953.87123071 Ry
+     estimated scf accuracy    <  144165.86169137 Ry
+
+     iteration # 73     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  6.3
+
+     negative rho (up, down):  7.071E+00 0.000E+00
+
+     total cpu time spent up to now is     5936.7 secs
+
+     total energy              =   -2979.27298625 Ry
+     estimated scf accuracy    <    2758.09042129 Ry
+
+     iteration # 74     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  4.7
+
+     negative rho (up, down):  6.630E+00 0.000E+00
+
+     total cpu time spent up to now is     5999.8 secs
+
+     total energy              =   -2981.71606142 Ry
+     estimated scf accuracy    <       6.81823899 Ry
+
+     iteration # 75     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.4
+
+     negative rho (up, down):  6.277E+00 0.000E+00
+
+     total cpu time spent up to now is     6044.2 secs
+
+     total energy              =   -2982.14868666 Ry
+     estimated scf accuracy    <       5.73360061 Ry
+
+     iteration # 76     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.1
+
+     negative rho (up, down):  5.937E+00 0.000E+00
+
+     total cpu time spent up to now is     6084.8 secs
+
+     total energy              =   -2982.24527854 Ry
+     estimated scf accuracy    <       5.07736986 Ry
+
+     iteration # 77     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  5.574E+00 0.000E+00
+
+     total cpu time spent up to now is     6124.3 secs
+
+     total energy              =   -2982.17441446 Ry
+     estimated scf accuracy    <       4.56975755 Ry
+
+     iteration # 78     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  5.114E+00 0.000E+00
+
+     total cpu time spent up to now is     6163.5 secs
+
+     total energy              =   -2981.86771133 Ry
+     estimated scf accuracy    <       4.24570686 Ry
+
+     iteration # 79     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.9
+
+     negative rho (up, down):  3.691E+00 0.000E+00
+
+     total cpu time spent up to now is     6214.5 secs
+
+     total energy              =   -2981.28882814 Ry
+     estimated scf accuracy    <    3977.47770429 Ry
+
+     iteration # 80     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  4.7
+
+     negative rho (up, down):  3.365E+00 0.000E+00
+
+     total cpu time spent up to now is     6277.4 secs
+
+     total energy              =   -2982.21986497 Ry
+     estimated scf accuracy    <     203.45207437 Ry
+
+     iteration # 81     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.5
+
+     negative rho (up, down):  2.962E+00 0.000E+00
+
+     total cpu time spent up to now is     6322.9 secs
+
+     total energy              =   -2982.38478268 Ry
+     estimated scf accuracy    <     481.36862274 Ry
+
+     iteration # 82     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.4
+
+     negative rho (up, down):  2.773E+00 0.000E+00
+
+     total cpu time spent up to now is     6367.7 secs
+
+     total energy              =   -2983.08018377 Ry
+     estimated scf accuracy    <     160.54127746 Ry
+
+     iteration # 83     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.9
+
+     negative rho (up, down):  4.377E+00 0.000E+00
+
+     total cpu time spent up to now is     6419.9 secs
+
+     total energy              =   -2980.95215128 Ry
+     estimated scf accuracy    <   17969.64361462 Ry
+
+     iteration # 84     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  4.2
+
+     negative rho (up, down):  4.665E+00 0.000E+00
+
+     total cpu time spent up to now is     6475.9 secs
+
+     total energy              =   -2981.73124232 Ry
+     estimated scf accuracy    <    1231.90897930 Ry
+
+     iteration # 85     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.9
+
+     negative rho (up, down):  5.072E+00 0.000E+00
+
+     total cpu time spent up to now is     6528.2 secs
+
+     total energy              =   -2980.73505227 Ry
+     estimated scf accuracy    <     902.11306218 Ry
+
+     iteration # 86     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  4.0
+
+     negative rho (up, down):  4.863E+00 0.000E+00
+
+     total cpu time spent up to now is     6581.0 secs
+
+     total energy              =   -2981.84745557 Ry
+     estimated scf accuracy    <      33.15823109 Ry
+
+     iteration # 87     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  4.556E+00 0.000E+00
+
+     total cpu time spent up to now is     6623.7 secs
+
+     total energy              =   -2982.51823196 Ry
+     estimated scf accuracy    <      31.99571198 Ry
+
+     iteration # 88     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  4.510E+00 0.000E+00
+
+     total cpu time spent up to now is     6665.2 secs
+
+     total energy              =   -2982.25888821 Ry
+     estimated scf accuracy    <      21.42489140 Ry
+
+     iteration # 89     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.2
+
+     negative rho (up, down):  5.514E+00 0.000E+00
+
+     total cpu time spent up to now is     6707.4 secs
+
+     total energy              =   -2981.26486035 Ry
+     estimated scf accuracy    <       8.76614185 Ry
+
+     iteration # 90     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  5.7
+
+     negative rho (up, down):  1.368E+01 0.000E+00
+
+     total cpu time spent up to now is     6782.8 secs
+
+     total energy              =   -2859.66449287 Ry
+     estimated scf accuracy    <  185278.92925519 Ry
+
+     iteration # 91     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations = 14.4
+
+     negative rho (up, down):  1.302E+01 0.000E+00
+
+     total cpu time spent up to now is     6977.7 secs
+
+     total energy              =   -2688.90828402 Ry
+     estimated scf accuracy    <  454349.09992758 Ry
+
+     iteration # 92     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  9.3
+
+     negative rho (up, down):  8.617E+00 0.000E+00
+
+     total cpu time spent up to now is     7102.5 secs
+
+     total energy              =   -2810.88033996 Ry
+     estimated scf accuracy    <  340315.55813773 Ry
+
+     iteration # 93     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  7.3
+
+     negative rho (up, down):  9.740E+00 0.000E+00
+
+     total cpu time spent up to now is     7200.0 secs
+
+     total energy              =   -2815.37500681 Ry
+     estimated scf accuracy    <  331739.52846770 Ry
+
+     iteration # 94     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  6.7
+
+     negative rho (up, down):  1.200E+01 0.000E+00
+
+     total cpu time spent up to now is     7288.8 secs
+
+     total energy              =   -2744.18990542 Ry
+     estimated scf accuracy    <  402733.47539018 Ry
+
+     iteration # 95     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  5.9
+
+     negative rho (up, down):  8.631E+00 0.000E+00
+
+     total cpu time spent up to now is     7367.5 secs
+
+     total energy              =   -2817.24257942 Ry
+     estimated scf accuracy    <  423232.62313581 Ry
+
+     iteration # 96     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  7.7
+
+     negative rho (up, down):  1.253E+01 0.000E+00
+
+     total cpu time spent up to now is     7469.9 secs
+
+     total energy              =   -2876.58802575 Ry
+     estimated scf accuracy    <  329109.39951991 Ry
+
+     iteration # 97     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  7.6
+
+     negative rho (up, down):  1.006E+01 0.000E+00
+
+     total cpu time spent up to now is     7571.7 secs
+
+     total energy              =   -2935.29489785 Ry
+     estimated scf accuracy    <  160576.19803031 Ry
+
+     iteration # 98     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  7.2
+
+     negative rho (up, down):  9.439E+00 0.000E+00
+
+     total cpu time spent up to now is     7667.6 secs
+
+     total energy              =   -2971.38345041 Ry
+     estimated scf accuracy    <   64016.91872738 Ry
+
+     iteration # 99     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  7.3
+
+     negative rho (up, down):  8.454E+00 0.000E+00
+
+     total cpu time spent up to now is     7766.1 secs
+
+     total energy              =   -2976.38021066 Ry
+     estimated scf accuracy    <    6375.69231190 Ry
+
+     iteration #100     ecut=    60.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  8.6
+
+     negative rho (up, down):  1.634E+01 0.000E+00
+
+     total cpu time spent up to now is     7882.3 secs
+
+     total energy              =   -2924.29411794 Ry
+     estimated scf accuracy    <  199115.36544152 Ry
+
+     End of self-consistent calculation
+
+     convergence NOT achieved after 100 iterations: stopping
+
+     Writing config to output data dir ./tmp/wte2.save/ :
+     XML data file, charge density
+ 
+     init_run     :      6.37s CPU      6.76s WALL (       1 calls)
+     electrons    :   7934.39s CPU   7875.09s WALL (       1 calls)
+
+     Called by init_run:
+     wfcinit      :      2.82s CPU      3.33s WALL (       1 calls)
+     potinit      :      2.35s CPU      2.00s WALL (       1 calls)
+     hinit0       :      0.63s CPU      0.66s WALL (       1 calls)
+
+     Called by electrons:
+     c_bands      :   7599.64s CPU   7550.62s WALL (     100 calls)
+     sum_band     :    230.30s CPU    230.85s WALL (     100 calls)
+     v_of_rho     :      5.60s CPU      5.39s WALL (     101 calls)
+     newd         :     28.79s CPU     28.80s WALL (     101 calls)
+                                       28.80s GPU  (     101 calls)
+     PAW_pot      :     23.53s CPU     20.44s WALL (     101 calls)
+     mix_rho      :     23.74s CPU     23.25s WALL (     100 calls)
+
+     Called by c_bands:
+     init_us_2    :      3.36s CPU      3.30s WALL (    5628 calls)
+     ccgdiagg     :   6717.23s CPU   6667.41s WALL (    2800 calls)
+     wfcrot       :    818.33s CPU    819.26s WALL (    2800 calls)
+                                      819.22s GPU  (    2800 calls)
+
+     Called by *cgdiagg:
+     h_psi        :   1957.42s CPU   1979.45s WALL (  883614 calls)
+                                     1975.84s GPU  (  883614 calls)
+     s_psi        :   3468.20s CPU   3401.01s WALL ( 1764428 calls)
+
+     Called by h_psi:
+     h_psi:calbec :     16.42s CPU    715.02s WALL (  883614 calls)
+                                      711.22s GPU  (  883614 calls)
+     vloc_psi     :    615.27s CPU    628.03s WALL (  883614 calls)
+                                      624.40s GPU  (  883614 calls)
+     add_vuspsi   :    103.48s CPU    601.46s WALL (  883614 calls)
+                                      596.61s GPU  (  883614 calls)
+     hs_1psi      :   3249.64s CPU   3716.42s WALL (  880814 calls)
+                                     3711.93s GPU  (  880814 calls)
+     s_1psi       :   2089.53s CPU   2540.14s WALL (  880814 calls)
+                                     2535.92s GPU  (  880814 calls)
+
+     General routines
+     calbec       :     27.09s CPU     27.77s WALL ( 1767228 calls)
+     fft          :     14.25s CPU      8.69s WALL (    2519 calls)
+                                        0.94s GPU  (    2115 calls)
+     ffts         :      2.30s CPU      2.48s WALL (   13104 calls)
+                                        1.21s GPU  (   12700 calls)
+     fftw         :     40.35s CPU    451.11s WALL ( 4600696 calls)
+                                      430.87s GPU  ( 4600696 calls)
+     interpolate  :     18.80s CPU     11.15s WALL (     404 calls)
+     davcio       :      0.01s CPU      0.86s WALL (      46 calls)
+ 
+     Parallel routines
+ 
+     PWSCF        :      2h12m CPU      2h11m WALL
+
+ 
+   This run was terminated on:  14:54:54  14Dec2025            
+
+=------------------------------------------------------------------------------=
+   JOB DONE.
+=------------------------------------------------------------------------------=

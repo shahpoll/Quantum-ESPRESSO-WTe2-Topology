@@ -17,7 +17,7 @@
     occupations = 'smearing'
     smearing = 'mv'
     degauss = 0.001
-    nbnd = 56
+    nbnd = 64
 /
 &ELECTRONS
     startingwfc = 'atomic'
@@ -27,6 +27,7 @@
     mixing_mode = 'local-TF'
     conv_thr = 1.0d-8
     diagonalization = 'cg'
+    diago_cg_maxiter = 100
     electron_maxstep = 100
 /
 ATOMIC_SPECIES

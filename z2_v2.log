@@ -1,0 +1,7 @@
+nohup: ignoring input
+GOD MODE: Wilson Loop Z2 Calculation (v3.1 Syntax)
+Running Z2 Analysis...
+ Error: value of berry_task not recognised in param_read
+Error: examine the output/error file for details
+Z2 Analysis Done. Checking output...
+ls: cannot access 'wte2_*.dat': No such file or directory
