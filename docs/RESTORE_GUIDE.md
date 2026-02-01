@@ -61,6 +61,21 @@ cd ~/qe_server_jarvis
 git checkout migration-backup-jan2026
 ```
 
+### C. Resetting "Main" (Discarding Laptop Conflicts)
+Since you decided to ignore the old laptop changes and keep your current work as the truth:
+```bash
+# After checking out migration-backup-jan2026 (above)
+# 1. Delete the old conflicting main locally
+git branch -D main
+
+# 2. Rename your current branch to main
+git branch -m main
+
+# 3. Force push to GitHub (This makes your current work the OFFICIAL main)
+git push -f origin main
+```
+Now your repo is clean and ready for work!
+
 ## 3. Restore Conda Environments
 1. Download & Install Miniforge:
 ```bash
