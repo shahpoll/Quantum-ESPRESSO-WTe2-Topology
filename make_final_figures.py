@@ -68,7 +68,8 @@ def plot_shc_final():
     
     fig, ax = plt.subplots(figsize=(8, 6))
     
-    ax.plot(e, shc, color='#D50032', linewidth=3, label=r'$\sigma_{xy}^{spin}$')
+    ax.plot(e, shc, color='#D50032', linewidth=2, label='Spin Hall Conductivity')
+    ax.fill_between(e, shc, 0, color='#D50032', alpha=0.2)
     
     # Physics markers
     ax.axvline(0, color='black', linestyle='-', linewidth=1)

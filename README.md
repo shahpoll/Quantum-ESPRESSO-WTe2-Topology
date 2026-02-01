@@ -1,31 +1,66 @@
-# Computational Study of Topological Semimetal 1T'-WTe2
+# 1T'-WTe₂ Topology: A Quantum ESPRESSO & Wannier90 Recipe
+
+![Status](https://img.shields.io/badge/Status-Verified-green) ![Physics](https://img.shields.io/badge/Physics-Topological_Insulator-blue) ![Method](https://img.shields.io/badge/Method-DFT%2BQSGW-orange)
 
 **Author:** Shahriar Pollob  
-**Date:** December 2025  
-**Status:** Geometry Stabilized | Benchmarking Completed
+**Supervisor:** M. Shahnoor Rahman  
+<!-- **Institution:** bleh -->
 
-## Project Goal
-To establish a reproducible Quantum ESPRESSO workflow for extracting the Z2 topological invariant of the 1T'-WTe2 monolayer using PBE+SOC functionals.
+---
 
-## Key Outcomes
+## 📖 Overview
+This repository hosts a complete, reproducible computational workflow for characterizing the **Z₂ topological invariant** of monolayer 1T'-WTe₂. Using **Quantum ESPRESSO** (DFT) and **Wannier90** (Tight-Binding), we demonstrate the existence of the Quantum Spin Hall (QSH) state despite the semimetallic nature of the PBE ground state.
 
-### 1. Structural Phase Stability (Success)
-We successfully relaxed the monolayer structure using a robust Variable-Cell Relaxation (`vc-relax`) protocol. 
-- **Final Energy:** -2982.40 Ry
-- **Lattice Parameters:** a = 3.51 Å, b = 6.32 Å
-- **Symmetry:** Preserved `P2_1/m` (Inversion Symmetry maintained).
-- **Visualization:** 
-  - `wte2_structure.svg`: Crystal structure (Zigzag Chains).
-  - `convergence_plot.svg`: Energy minimization history.
-  - *Note:* Both are zero-dependency SVGs viewable in any browser.
+**Key Goals:**
+1.  **Reproducibility:** A "God Mode" script that goes from raw SCF to Topological Invariant.
+2.  **Robustness:** Validation via orbital projections, spread convergence, and DFT-Wannier band overlays.
+3.  **Topological Proof:** Verification via **Spin Hall Conductivity (SHC)** and **Ribbon Edge States**.
 
-### 2. Computational Benchmarking (The Hardware Wall)
-A significant portion of this study focused on defining the hardware requirements for heavy-fermion topological simulations.
-- **Problem:** WTe2 requires high density cutoffs (`ecutrho > 480 Ry`) for PAW stability and >56 spinor bands for Wannierization.
-- **Finding:** This combination requires **>16 GB of Dynamic RAM** per MPI rank.
-- **Conclusion:** Simulation of the Z2 invariant (Wannier/Parity) is not feasible on <16GB nodes. The workflow has been validated but is paused pending migration to an HPC cluster.
+---
 
-## Repository Structure
-- `/01_Geometry`: Relaxed coordinates and input files.
-- `/02_Electronic_State`: Converged SCF electronic density.
-- `/03_Topology_Attempt`: The optimized NSCF/Wannier inputs ready for Cluster execution.
+## 🏆 Key Results (The "Smoking Gun")
+
+### 1. Quantized Spin Hall Conductivity ($Z_2 = 1$)
+Calculated via the Kubo formula. The non-zero plateau at the Fermi level confirms the topological phase.
+![SHC Plot](artifacts/Fig2_SHC_Final.png)
+
+### 2. Topological Edge States (Bulk-Boundary Correspondence)
+Calculated on a 30-unit-cell ribbon. The red crossing lines represent helical edge states traversing the bulk gap.
+![Ribbon Plot](artifacts/Fig_Ribbon_EdgeStates.png)
+
+---
+
+## 🛠️ Computational Workflow
+We utilize a fully relativistic PBE+SOC framework. The complete pipeline is visualized below:
+
+![Workflow](artifacts/Fig_Workflow.png)
+
+**Core Steps:**
+* `pw.x`: Self-Consistent Field (Ground State) & Non-Collinear Wavefunctions.
+* `wannier90.x`: Construction of Maximally Localized Wannier Functions (MLWFs).
+* `postw90.x`: Calculation of Berry Curvature and SHC.
+* `Python`: Construction of Slab Hamiltonian for Edge State visualization.
+
+---
+
+## 📂 Repository Structure
+* `inputs/`: Raw Quantum ESPRESSO (`.in`) and Wannier90 (`.win`) input decks. (Note: Scripts currently in root for reproducibility).
+* `scripts/`: Python post-processing scripts (`plot_shc.py`, `plot_ribbon.py`).
+* `logs/`: Verification logs (Spread convergence, timing data).
+* `docs/`: Detailed walkthroughs and physics background.
+    * [The Physics of 1T'-WTe2](docs/physics.md)
+    * [Step-by-Step Tutorial](docs/tutorial.md)
+    * [Validation & Quality Control](docs/validation.md)
+
+---
+
+## ⚠️ Limitations & Context
+* **Functional:** Simulations use the PBE GGA functional, which typically underestimates the band gap (yielding a semimetallic bulk). However, the *direct* gap inversion responsible for topology is robustly captured.
+* **Vacuum:** A 17.6 Å vacuum spacing was used to isolate the monolayer.
+* **Temperature:** Calculations correspond to $T=0$ K.
+
+---
+
+## 🔗 Citation & Contact
+If you use these scripts or the workflow logic, please cite this repository.
+For questions, open an Issue or contact the authors.

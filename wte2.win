@@ -119,9 +119,9 @@ end kpoints
 
 
 ! --- Band Structure Settings (Enabled) ---
-bands_plot = true
-bands_num_points = 100
-bands_plot_format = gnuplot
+! bands_plot = true
+! bands_num_points = 100
+! bands_plot_format = gnuplot
 
 begin kpoint_path
 G 0.0 0.0 0.0  X 0.5 0.0 0.0
@@ -129,3 +129,5 @@ X 0.5 0.0 0.0  M 0.5 0.5 0.0
 M 0.5 0.5 0.0  G 0.0 0.0 0.0
 G 0.0 0.0 0.0  Y 0.0 0.5 0.0
 end kpoint_path
+! --- Hamiltonian Plotting ---
+write_hr = true

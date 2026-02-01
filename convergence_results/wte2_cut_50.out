@@ -1,0 +1,240 @@
+
+     Program PWSCF v.7.4.1 starts on 15Dec2025 at 23:39: 1 
+
+     This program is part of the open-source Quantum ESPRESSO suite
+     for quantum simulation of materials; please cite
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 21 395502 (2009);
+         "P. Giannozzi et al., J. Phys.:Condens. Matter 29 465901 (2017);
+         "P. Giannozzi et al., J. Chem. Phys. 152 154105 (2020);
+          URL http://www.quantum-espresso.org", 
+     in publications or presentations arising from this work. More details at
+     http://www.quantum-espresso.org/quote
+
+     Parallel version (MPI & OpenMP), running on       8 processor cores
+     Number of MPI processes:                 4
+     Threads/MPI process:                     2
+
+     MPI processes distributed on     1 nodes
+     23655 MiB available memory on the printing compute node when the environment starts
+ 
+     Waiting for input...
+     Reading input from standard input
+
+     Current dimensions of program PWSCF are:
+     Max number of different atomic species (ntypx) = 10
+     Max number of k-points (npk) =  40000
+     Max angular momentum in pseudopotentials (lmaxx) =  4
+     file W.rel-pbe-spn-kjpaw_psl.1.0.0.UPF: wavefunction(s)  6S 5P 5D renormalized
+     file Te.rel-pbe-n-kjpaw_psl.1.0.0.UPF: wavefunction(s)  5S 5P 5P renormalized
+     Message from routine setup:
+     using ibrav=0 with symmetry is DISCOURAGED, use correct ibrav instead
+ 
+     R & G space division:  proc/nbgrp/npool/nimage =       4
+     Subspace diagonalization in iterative solution of the eigenvalue problem:
+     a serial algorithm will be used
+
+ 
+     Parallelization info
+     --------------------
+     sticks:   dense  smooth     PW     G-vecs:    dense   smooth      PW
+     Min         626     311     91               100732    35592    5552
+     Max         627     313     92               100739    35597    5553
+     Sum        2507    1249    365               402947   142375   22211
+ 
+     Using Slab Decomposition
+ 
+
+
+     bravais-lattice index     =            0
+     lattice parameter (alat)  =       6.6025  a.u.
+     unit-cell volume          =    2984.4785 (a.u.)^3
+     number of atoms/cell      =            6
+     number of atomic types    =            2
+     number of electrons       =        52.00
+     number of Kohn-Sham states=           64
+     kinetic-energy cutoff     =      50.0000  Ry
+     charge density cutoff     =     400.0000  Ry
+     scf convergence threshold =      1.0E-08
+     mixing beta               =       0.0500
+     number of iterations used =            8  local-TF  mixing
+     Exchange-correlation= SLA  PW   PBX  PBC
+                           (   1   4   3   4   0   0   0)
+     Non magnetic calculation with spin-orbit
+
+
+     GPU acceleration is ACTIVE.  1 visible GPUs per MPI rank
+
+     Message from routine print_cuda_info:
+     High GPU oversubscription detected. Are you sure this is what you want?
+
+     celldm(1)=   6.602500  celldm(2)=   0.000000  celldm(3)=   0.000000
+     celldm(4)=   0.000000  celldm(5)=   0.000000  celldm(6)=   0.000000
+
+     crystal axes: (cart. coord. in units of alat)
+               a(1) = (   1.000000   0.000000   0.000000 )  
+               a(2) = (   0.000000   1.811435   0.000000 )  
+               a(3) = (   0.000000   0.000000   5.724275 )  
+
+     reciprocal axes: (cart. coord. in units 2 pi/alat)
+               b(1) = (  1.000000  0.000000  0.000000 )  
+               b(2) = (  0.000000  0.552048  0.000000 )  
+               b(3) = (  0.000000  0.000000  0.174695 )  
+
+
+     PseudoPot. # 1 for W  read from file:
+     ./W.rel-pbe-spn-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 51235a9978e123729cef7a6d558439d4
+     Pseudo is Projector augmented-wave + core cor, Zval = 14.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.2.2
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1273 points, 10 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   1
+                l(6) =   1
+                l(7) =   2
+                l(8) =   2
+                l(9) =   2
+               l(10) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     PseudoPot. # 2 for Te read from file:
+     ./Te.rel-pbe-n-kjpaw_psl.1.0.0.UPF
+     MD5 check sum: 6ffde90f16471d786941b44326de665d
+     Pseudo is Projector augmented-wave + core cor, Zval =  6.0
+     Generated using &quot;atomic&quot; code by A. Dal Corso  v.6.3
+     Shape of augmentation charge: PSQ
+     Using radial grid of 1245 points, 10 beta functions with: 
+                l(1) =   0
+                l(2) =   0
+                l(3) =   1
+                l(4) =   1
+                l(5) =   1
+                l(6) =   1
+                l(7) =   2
+                l(8) =   2
+                l(9) =   2
+               l(10) =   2
+     Q(r) pseudized with 0 coefficients 
+
+
+     atomic species   valence    mass     pseudopotential
+     W                14.00   183.84000     W ( 1.00)
+     Te                6.00   127.60000     Te( 1.00)
+
+      2 Sym. Ops. (no inversion) found
+
+
+
+   Cartesian axes
+
+     site n.     atom                  positions (alat units)
+         1        W      tau(   1) = (   0.5000000   1.7417645   2.8621373  )
+         2        W      tau(   2) = (   0.0000000   1.0904960   2.8621373  )
+         3        Te     tau(   3) = (   0.0000000   0.3786445   2.6063767  )
+         4        Te     tau(   4) = (   0.5000000   1.2873911   2.5075185  )
+         5        Te     tau(   5) = (   0.0000000   1.5903067   3.1861312  )
+         6        Te     tau(   6) = (   0.5000000   0.6815600   3.0872730  )
+
+     number of k points=    28  Marzari-Vanderbilt smearing, width (Ry)=  0.0010
+                       cart. coord. in units 2pi/alat
+        k(    1) = (   0.0000000   0.0000000   0.0000000), wk =   0.0138889
+        k(    2) = (   0.0000000   0.0920081   0.0000000), wk =   0.0277778
+        k(    3) = (   0.0000000   0.1840162   0.0000000), wk =   0.0277778
+        k(    4) = (   0.0000000  -0.2760242   0.0000000), wk =   0.0138889
+        k(    5) = (   0.0833333   0.0000000   0.0000000), wk =   0.0277778
+        k(    6) = (   0.0833333   0.0920081   0.0000000), wk =   0.0555556
+        k(    7) = (   0.0833333   0.1840162   0.0000000), wk =   0.0555556
+        k(    8) = (   0.0833333  -0.2760242   0.0000000), wk =   0.0277778
+        k(    9) = (   0.1666667   0.0000000   0.0000000), wk =   0.0277778
+        k(   10) = (   0.1666667   0.0920081   0.0000000), wk =   0.0555556
+        k(   11) = (   0.1666667   0.1840162   0.0000000), wk =   0.0555556
+        k(   12) = (   0.1666667  -0.2760242   0.0000000), wk =   0.0277778
+        k(   13) = (   0.2500000   0.0000000   0.0000000), wk =   0.0277778
+        k(   14) = (   0.2500000   0.0920081   0.0000000), wk =   0.0555556
+        k(   15) = (   0.2500000   0.1840162   0.0000000), wk =   0.0555556
+        k(   16) = (   0.2500000  -0.2760242   0.0000000), wk =   0.0277778
+        k(   17) = (   0.3333333   0.0000000   0.0000000), wk =   0.0277778
+        k(   18) = (   0.3333333   0.0920081   0.0000000), wk =   0.0555556
+        k(   19) = (   0.3333333   0.1840162   0.0000000), wk =   0.0555556
+        k(   20) = (   0.3333333  -0.2760242   0.0000000), wk =   0.0277778
+        k(   21) = (   0.4166667   0.0000000   0.0000000), wk =   0.0277778
+        k(   22) = (   0.4166667   0.0920081   0.0000000), wk =   0.0555556
+        k(   23) = (   0.4166667   0.1840162   0.0000000), wk =   0.0555556
+        k(   24) = (   0.4166667  -0.2760242   0.0000000), wk =   0.0277778
+        k(   25) = (  -0.5000000   0.0000000   0.0000000), wk =   0.0138889
+        k(   26) = (  -0.5000000   0.0920081   0.0000000), wk =   0.0277778
+        k(   27) = (  -0.5000000   0.1840162   0.0000000), wk =   0.0277778
+        k(   28) = (  -0.5000000  -0.2760242   0.0000000), wk =   0.0138889
+
+     Dense  grid:   402947 G-vectors     FFT dimensions: (  45,  80, 243)
+
+     Smooth grid:   142375 G-vectors     FFT dimensions: (  30,  54, 180)
+
+     Estimated max dynamical RAM per process >       1.38 GB
+
+     Estimated total dynamical RAM >       5.53 GB
+
+     Initial potential from superposition of free atoms
+
+     starting charge      51.9980, renormalised to      52.0000
+
+     negative rho (up, down):  5.042E-04 0.000E+00
+     Starting wfcs are   84 atomic wfcs
+     Checking if some PAW data can be deallocated... 
+
+     total cpu time spent up to now is       62.6 secs
+
+     per-process dynamical memory:   666.9 Mb
+
+     Self-consistent Calculation
+
+     iteration #  1     ecut=    50.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  1.00E-02,  avg # of iterations =  2.7
+
+     negative rho (up, down):  3.656E-04 0.000E+00
+
+     total cpu time spent up to now is      555.0 secs
+
+     total energy              =   -2982.41948913 Ry
+     estimated scf accuracy    <       1.78349221 Ry
+
+     iteration #  2     ecut=    50.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.8
+
+     negative rho (up, down):  2.501E-02 0.000E+00
+
+     total cpu time spent up to now is     1109.9 secs
+
+     total energy              =   -2982.95131123 Ry
+     estimated scf accuracy    <       1.94467996 Ry
+
+     iteration #  3     ecut=    50.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.264E-02 0.000E+00
+
+     total cpu time spent up to now is     1526.2 secs
+
+     total energy              =   -2983.33294703 Ry
+     estimated scf accuracy    <       1.96604731 Ry
+
+     iteration #  4     ecut=    50.00 Ry     beta= 0.05
+     CG style diagonalization
+     ethr =  3.43E-03,  avg # of iterations =  3.0
+
+     negative rho (up, down):  2.161E+00 0.000E+00
+
+     total cpu time spent up to now is     1940.5 secs
+
+     total energy              =   -2982.06555472 Ry
+     estimated scf accuracy    <       1.90933095 Ry
+
+     iteration #  5     ecut=    50.00 Ry     beta= 0.05
+     CG style diagonalization

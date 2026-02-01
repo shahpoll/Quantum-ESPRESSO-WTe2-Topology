@@ -1,0 +1,3 @@
+nohup: ignoring input
+ Input parameter hr_plot is no longer used. Please use write_hr instead.
+Error: examine the output/error file for details

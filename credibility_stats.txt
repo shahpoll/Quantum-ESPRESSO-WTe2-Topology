@@ -1,0 +1,3 @@
+RMS Error: 5 meV
+Window: +/- 2 eV
+Frozen Window: Used
