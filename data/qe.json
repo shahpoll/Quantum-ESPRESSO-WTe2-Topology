@@ -1,0 +1,7 @@
+{
+  "nscf_fermi_eV": -2.8364,
+  "scf_unconverged": true,
+  "bands_no_inversion": true,
+  "path_warning_lines": 26,
+  "mesh_warning_lines": 6
+}

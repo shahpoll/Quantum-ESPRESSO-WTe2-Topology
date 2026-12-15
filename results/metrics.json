@@ -1,0 +1,93 @@
+{
+  "qe": {
+    "nscf_fermi_eV": -2.8364,
+    "scf_unconverged": true,
+    "bands_no_inversion": true,
+    "path_warning_lines": 26,
+    "mesh_warning_lines": 6
+  },
+  "wannier": {
+    "disentanglement_warning": true,
+    "total_A2": 1318.871064545,
+    "mean_A2": 29.97434237602273
+  },
+  "internal_replay": {
+    "unweighted": {
+      "count": 14300,
+      "rms_meV": 58.88073285139446,
+      "max_abs_meV": 714.1839819958537
+    },
+    "multiplicity": {
+      "count": 14300,
+      "rms_meV": 17.520611075525125,
+      "max_abs_meV": 175.93022819135828
+    },
+    "multiplicity_and_images": {
+      "count": 14300,
+      "rms_meV": 0.0033715379380338376,
+      "max_abs_meV": 0.01267932555126805
+    }
+  },
+  "qe_path": {
+    "minimum_direct_meV": 92.9000000000002,
+    "signed_indirect_meV": -298.20000000000005,
+    "valence_max_station": 78,
+    "conduction_min_station": 2
+  },
+  "nscf_mesh": {
+    "count": 144,
+    "rms_meV": 0.02934181737196673,
+    "max_abs_meV": 0.0535598907096535
+  },
+  "qe_distinct_path": {
+    "count": 160,
+    "rms_meV": 28.860780533328025,
+    "max_abs_meV": 220.4298168716683
+  },
+  "qe_off_mesh": {
+    "count": 150,
+    "rms_meV": 29.807285219839546,
+    "max_abs_meV": 220.4298168716683
+  },
+  "qe_off_mesh_52": {
+    "count": 75,
+    "rms_meV": 15.948436331211507,
+    "max_abs_meV": 71.02510580040766
+  },
+  "qe_off_mesh_53": {
+    "count": 75,
+    "rms_meV": 39.020454673709565,
+    "max_abs_meV": 220.4298168716683
+  },
+  "nearest_energy_off_mesh": {
+    "count": 150,
+    "rms_meV": 16.26091114303512,
+    "max_abs_meV": 71.02510580040766
+  },
+  "nearest_energy_shared_export": {
+    "count": 64,
+    "rms_meV": 20.907070554285585,
+    "max_abs_meV": 71.02779999999997
+  },
+  "worst_rank_difference": {
+    "qe_station": 13,
+    "fractional_k": [
+      0.3,
+      0.0
+    ],
+    "qe_rank": 53,
+    "wannier_rank": 27,
+    "qe_eV": -2.1886,
+    "wannier_eV": -2.4090298168716684
+  },
+  "opposite_k_mesh": {
+    "count": 144,
+    "rms_meV": 0.004799675430036807,
+    "max_abs_meV": 0.01171214011375099
+  },
+  "opposite_k_path": {
+    "count": 160,
+    "rms_meV": 9.058657369897407,
+    "max_abs_meV": 66.71393368075496
+  }
+}

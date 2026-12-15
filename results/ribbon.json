@@ -1,0 +1,75 @@
+{
+  "original_unweighted": {
+    "rank": 1104,
+    "width": 30,
+    "passes_old_rule": true,
+    "stations": [
+      {
+        "grid_index": 60,
+        "raw_eV": -0.1471876344098976,
+        "first_three": 0.2346423418857813,
+        "last_three": 0.025805284602652176,
+        "participation_cells": 21.13533119458553
+      },
+      {
+        "grid_index": 75,
+        "raw_eV": 0.004579448779131686,
+        "first_three": 0.11728595211715834,
+        "last_three": 0.10337942076263351,
+        "participation_cells": 28.029644679918295
+      }
+    ]
+  },
+  "corrected": [
+    {
+      "width": 30,
+      "kx": 0.2,
+      "relative_eV": 0.2095995205321084,
+      "first_three": 3.671739992912365e-06,
+      "last_three": 0.8342462329532446,
+      "nearest_minus_k_meV": 0.4638446898361792
+    },
+    {
+      "width": 30,
+      "kx": 0.3,
+      "relative_eV": -0.10702213402727123,
+      "first_three": 0.9675876071449238,
+      "last_three": 3.566592727760831e-08,
+      "nearest_minus_k_meV": 1.2390839278895172
+    },
+    {
+      "width": 30,
+      "kx": 0.4,
+      "relative_eV": 0.13957839944471262,
+      "first_three": 0.9969433040687723,
+      "last_three": 2.6104187485744967e-13,
+      "nearest_minus_k_meV": 2.3154788514601066
+    },
+    {
+      "width": 40,
+      "kx": 0.2,
+      "relative_eV": 0.20959936657105116,
+      "first_three": 1.3214866390836046e-07,
+      "last_three": 0.8341586391713037,
+      "nearest_minus_k_meV": 1.6014469172276335
+    },
+    {
+      "width": 40,
+      "kx": 0.3,
+      "relative_eV": -0.10702213904331925,
+      "first_three": 0.967587258489232,
+      "last_three": 1.480836949290226e-10,
+      "nearest_minus_k_meV": 1.2390890110820507
+    },
+    {
+      "width": 40,
+      "kx": 0.4,
+      "relative_eV": 0.1395783994447215,
+      "first_three": 0.9969433040687152,
+      "last_three": 1.7206007939862004e-17,
+      "nearest_minus_k_meV": 2.3154788514645475
+    }
+  ],
+  "physical_spin": "unavailable",
+  "time_reversal_sewing": "unavailable"
+}

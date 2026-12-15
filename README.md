@@ -1,66 +1,36 @@
-# 1T'-WTe₂ Topology: A Quantum ESPRESSO & Wannier90 Computational Pipeline
+# Monolayer WTe₂ · Reconstructing a Wannier band structure
 
-![Status](https://img.shields.io/badge/Status-Verified-green) ![Physics](https://img.shields.io/badge/Physics-Topological_Insulator-blue) ![Method](https://img.shields.io/badge/Method-Ab_Initio-orange)
+How closely can a spinor Hamiltonian reproduce the bands used to study monolayer WTe₂? This repository revisits the six-atom calculation presented at ICAP 2025. It includes the archived Quantum ESPRESSO (QE) band energies, the 44-orbital Wannier90 model, and Python code to test both.
 
-**Author:** Shahriar Pollob  
-**Supervisor:** M. Shahnoor Rahman  
+**The Hamiltonian reproduces all 14,300 saved Wannier energies within 0.0127 meV.** Comparing the same model with QE at 75 path momenta outside the input mesh gives a **29.81 meV RMS difference** for the two ranks around neutral filling. The first result checks how we read the Hamiltonian. The second measures how the two archived spectra differ between mesh points.
 
----
+> **Correction to the original release.** The claims of a verified Z₂ index, helical edge states, a quantized spin Hall plateau and a 5 meV fit are withdrawn. The original QE and Wannier runs carry convergence warnings. The [correction record](docs/corrections.md) traces each claim to its source, including the reports and talk.
 
-## 📖 Abstract
-This repository hosts a robust ab initio framework for the topological characterization of monolayer 1T'-WTe₂. Utilizing **Quantum ESPRESSO** (Density Functional Theory) and **Wannier90** (Maximally Localized Wannier Functions), we establish the existence of the Quantum Spin Hall (QSH) phase. Despite the semimetallic ground state of the PBE functional, the underlying topological invariant ($Z_2=1$) is preserved and rigorously verified.
+![QE and reconstructed Wannier bands along Γ–X–M–Γ–Y, with the signed differences below. The largest discrepancy is on Γ–X.](figures/bands.png)
 
-**Objectives:**
-1.  **Reproducibility:** A fully automated high-performance workflow from self-consistency to topological invariant.
-2.  **Verification:** Validated via orbital projection analysis, spread minimization, and band interpolation accuracy.
-3.  **Characterization:** Confirmation via intrinsic **Spin Hall Conductivity (SHC)** and explicit **Helical Edge States**.
+The displayed zero is the archived non-self-consistent (NSCF) mesh reference, −2.8364 eV. Solid lines with dots show QE ranks 52 and 53. Dashed lines show Wannier ranks 26 and 27 evaluated at the same momenta. The lower panel uses the unshifted difference in each pair. [Every plotted value](results/path.tsv) · [Rank assignment and uncertainty](docs/methods.md)
 
----
+## What the archive supports
 
-## 🎯 Key Results: Topological Characterization (The "Definitive Evidence")
+- **Bulk bands.** The closest same-momentum separation on the recorded QE path is 92.9 meV. The upper band reaches its minimum on Γ–X and the lower band reaches its maximum on Γ–Y, giving a signed indirect gap of −298.2 meV. These describe the printed path. The full-zone minimum direct gap and the numerical uncertainty of the physical gap remain open.
+- **Interpolation.** Dividing each hopping block by its multiplicity and using the shortest periodic images for each orbital pair changes the reconstruction substantially. The maximum discrepancy drops from 714.18 to 175.93 to 0.0127 meV as those corrections are applied. [Comparison script](scripts/calc_rms.py) · [Numerical results](results/metrics.json)
+- **Ribbon.** An energy crossing selected a state spread across about 28 of 30 cells. Corrected hoppings yield examples with strong boundary weight, but a necessary time-reversal check fails away from the input mesh. [Eigenvector and symmetry checks](docs/corrections.md)
+- **Optical response.** The archived Kubo file gives a symmetric optical response versus photon energy. Its nonzero xy component conflicts with the mirror symmetry of the recorded cell. [Corrected real and imaginary components](figures/optical.png)
 
-### 1. Quantized Spin Hall Conductivity (Topological Invariant)
-The calculation of the intrinsic Spin Hall Conductivity ($\sigma_{xy}^{spin}$) reveals a quantized non-zero plateau within the bulk band gap. This is the distinct transport signature of the Quantum Spin Hall (QSH) phase ($Z_2 = 1$). 
+## Reproduce the analysis
 
-![SHC Plot](figures/Fig2_SHC_Final.png)
+Use Python 3.13 from the repository root. The replay uses the bundled public data and runs locally on a CPU. The dependency installation is the only step that needs package downloads.
 
-### 2. Topological Edge States (Bulk-Boundary Correspondence)
-To verify the bulk topology, we constructed a slab Hamiltonian for a 30-unit-cell ribbon. The energy spectrum explicitly shows gapless helical edge states (red) connecting the valence and conduction manifolds, confirming the non-trivial topology.
-![Ribbon Plot](figures/Fig_Ribbon_EdgeStates.png)
+```sh
+python3.13 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python scripts/reproduce.py
+python -m unittest discover -s tests -v
+```
 
----
+The replay verifies the source checksums, recalculates the spectra and ribbon eigenvectors, compares the numerical outputs with [the reference tables](results/metrics.json), and writes fresh tables and plots under `build/`. For the energy comparisons alone, run `python scripts/calc_rms.py`. The [archived inputs](inputs/README.md) document what the original calculations requested. The [methods](docs/methods.md) include instructions for independently extracting the QE tables.
 
-## 🛠️ Computational Workflow
-We utilize a fully relativistic PBE+SOC framework. The complete pipeline is visualized below:
+## Conference record
 
-![Workflow](figures/Fig_Workflow.png)
-
-**Core Steps:**
-* `pw.x`: Self-Consistent Field (Ground State) & Non-Collinear Wavefunctions.
-* `wannier90.x`: Construction of Maximally Localized Wannier Functions (MLWFs).
-* `postw90.x`: Calculation of Berry Curvature and SHC.
-* `Python`: Construction of Slab Hamiltonian for Edge State visualization.
-
----
-
-## 📂 Repository Structure
-* `inputs/`: Raw Quantum ESPRESSO (`.in`) and Wannier90 (`.win`) input decks. (Note: Scripts currently in root for reproducibility).
-* `scripts/`: Python post-processing scripts (`plot_shc.py`, `plot_ribbon.py`).
-* `logs/`: Verification logs (Spread convergence, timing data).
-* `docs/`: Detailed walkthroughs and physics background.
-    * [The Physics of 1T'-WTe2](docs/physics.md)
-    * [Step-by-Step Tutorial](docs/tutorial.md)
-    * [Validation & Quality Control](docs/validation.md)
-
----
-
-## ⚠️ Limitations & Context
-* **Functional:** Simulations use the PBE GGA functional, which typically underestimates the band gap (yielding a semimetallic bulk). However, the *direct* gap inversion responsible for topology is robustly captured.
-* **Vacuum:** A 17.6 Å vacuum spacing was used to isolate the monolayer.
-* **Temperature:** Calculations correspond to $T=0$ K.
-
----
-
-## 🔗 Citation & Contact
-If you use these scripts or the workflow logic, please cite this repository.
-For questions, open an Issue or contact the authors.
+Shahriar Pollob presented the ICAP 2025 contribution with Apu Das, Mohammad Dilwar Ali Alvee and M. Shahnoor Rahman. The abstract describes a workflow for preparing a model for topological diagnostics. This repository correction is a subsequent reanalysis by the maintainer using public files. [Abstract 171, p. 144](https://icap2025.sust.edu/ICAP_2025_Abstract_Book_Final.pdf#page=144) · [Conference programme](https://icap2025.sust.edu/schedule.pdf#page=12) · [MIT license](LICENSE)
