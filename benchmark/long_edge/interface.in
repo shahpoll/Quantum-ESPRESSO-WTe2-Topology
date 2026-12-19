@@ -1,0 +1,4 @@
+&inputpp
+ prefix='wte2_p010_wan01', outdir='./scratch', seedname='p010_long',
+ write_amn=.true., write_mmn=.true., write_unk=.false.
+/

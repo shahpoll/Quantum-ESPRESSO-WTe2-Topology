@@ -10,7 +10,7 @@ N = 44
 
 
 def read_blocks():
-    """Unweighted matrices and the Wigner–Seitz multiplicity of each R."""
+    """Unweighted matrices and the Wigner-Seitz multiplicity of each R."""
     with (DATA / "wte2_hr.dat").open() as stream:
         next(stream)
         n, nr = int(next(stream)), int(next(stream))

@@ -64,11 +64,24 @@ class ArchiveTests(unittest.TestCase):
                                    [0, -223.26787])
 
     def test_document_targets(self):
-        for folder in (ROOT, ROOT / "docs", ROOT / "inputs"):
-            for doc in folder.glob("*.md"):
-                for target in re.findall(r"\]\(([^)]+)\)", doc.read_text()):
-                    if not target.startswith("https://"):
-                        self.assertTrue((doc.parent / target.split("#")[0]).is_file(), target)
+        docs = [ROOT / "README.md"]
+        for folder in ("docs", "inputs", "benchmark"):
+            docs.extend((ROOT / folder).rglob("*.md"))
+        for doc in docs:
+            for target in re.findall(r"\]\(([^)]+)\)", doc.read_text()):
+                if target.startswith(("https://", "http://")):
+                    continue
+                name, _, anchor = target.partition("#")
+                path = (doc.parent / name).resolve() if name else doc
+                self.assertTrue(path.is_relative_to(ROOT), (doc, target))
+                if name.endswith("/"):
+                    self.assertTrue(path.is_dir() and any(path.iterdir()), (doc, target))
+                    continue
+                self.assertTrue(path.is_file(), (doc, target))
+                if anchor:
+                    headings = re.findall(r"^#+ (.+)$", path.read_text(), re.MULTILINE)
+                    ids = [re.sub(r"[^\w -]", "", h.lower()).replace(" ", "-") for h in headings]
+                    self.assertIn(anchor, ids, (doc, target))
 
 
 if __name__ == "__main__":

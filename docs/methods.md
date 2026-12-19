@@ -39,7 +39,7 @@ Each row below compares all 44 sorted eigenvalues at all 325 stations with Wanni
 
 ## Comparison with first-principles energies
 
-Both QE calculations report a nonmagnetic, spin–orbit-coupled system with 52 electrons. Counting spinors once places the neutral-filling boundary between ranks 52 and 53. The reduced 44-dimensional Wannier subspace has different rank numbers. At Γ, Wannier ranks 26 and 27 match this QE pair. We use these fixed energy ranks across the path, checking the correspondence first at all 72 mesh points. Agreement on those input points is a calibration. At crossings, a sorted rank can change orbital character. The calculation measures energy differences and makes no wavefunction-identity assignment.
+Both QE calculations report a nonmagnetic, spin-orbit-coupled system with 52 electrons. Counting spinors once places the neutral-filling boundary between ranks 52 and 53. The reduced 44-dimensional Wannier subspace has different rank numbers. At Γ, Wannier ranks 26 and 27 match this QE pair. We use these fixed energy ranks across the path, checking the correspondence first at all 72 mesh points. Agreement on those input points is a calibration. At crossings, a sorted rank can change orbital character. The calculation measures energy differences and makes no wavefunction-identity assignment.
 
 For each comparison, Δ = E(Wannier) − E(QE) at the same k, and RMS = √[Σ Δ² / N]. Both spectra use their archived energy scales with no fitted shift. Only the plot subtracts the common NSCF reference −2.8364 eV. This choice cancels in the differences. The saved logs identify matching cells and pseudopotential checksums, while the original density lineage and convergence remain uncertain.
 

@@ -1,0 +1,28 @@
+&CONTROL
+ calculation='scf',prefix='w_p0175_d18_s05',restart_mode='from_scratch'
+ pseudo_dir='../inputs/pseudo',outdir='./scratch',disk_io='medium'
+ max_seconds=2800,tprnfor=.true.,tstress=.true.,verbosity='high'
+/
+&SYSTEM
+ ibrav=0,nat=6,ntyp=2,nbnd=148,ecutwfc=90,ecutrho=360
+ noncolin=.true.,lspinorb=.true.,occupations='smearing',smearing='mv',degauss=0.005
+/
+&ELECTRONS
+ conv_thr=1.0d-11,mixing_beta=0.4
+/
+ATOMIC_SPECIES
+W 183.84 W_nc_stringent.upf
+Te 127.60 Te_nc_stringent.upf
+CELL_PARAMETERS (bohr)
+6.69915734235 0.0 0.0
+0.0 11.890948714 0.0
+0.0 0.0 37.794522493
+ATOMIC_POSITIONS (bohr)
+W 3.3495786713785 11.50108118850368 19.03276406962359
+W 0.0 7.276543397099876 18.62695820292138
+Te 0.0 2.564854637150035 16.05049922734071
+Te 3.3495786713785 8.427286752339523 14.87053666512871
+Te 0.0 10.35033482736944 22.78918623224857
+Te 3.3495786713785 4.321822901237301 21.60922168963704
+K_POINTS automatic
+18 9 1 0 0 0

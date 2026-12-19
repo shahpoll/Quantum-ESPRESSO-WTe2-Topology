@@ -10,7 +10,7 @@ These five decks document the calculation behind the archive. Use the [replay in
 | [QE interface](wte2.pw2wan.in) | Spinor export of overlaps and projections | The archive does not supply the physical spin operator in the final gauge. |
 | [Wannier90](wte2.win) | 70 input states, 44 functions, W d and Te p projections, 12 × 6 × 1 mesh, outer window [−15, 40] eV, inner window [−10, 2] eV | Disentanglement used 200 iterations and missed its target. Localization ran for 100 iterations. |
 
-The six-atom W₂Te₄ calculation used QE 7.4.1, nonmagnetic PBE with spin–orbit coupling, relativistic PAW datasets and 60/720 Ry wavefunction/density cutoffs. The original QE output identifies the W and Te datasets by MD5 as `51235a9978e123729cef7a6d558439d4` and `6ffde90f16471d786941b44326de665d`. The cell height is 20 Å including the layer.
+The six-atom W₂Te₄ calculation used QE 7.4.1, nonmagnetic PBE with spin-orbit coupling, relativistic PAW datasets and 60/720 Ry wavefunction/density cutoffs. The original QE output identifies the W and Te datasets by MD5 as `51235a9978e123729cef7a6d558439d4` and `6ffde90f16471d786941b44326de665d`. The cell height is 20 Å including the layer.
 
 The bands input lists in-plane lengths of 3.495047 and 6.331407 Å. The [bands output](https://github.com/shahpoll/Quantum-ESPRESSO-WTe2-Topology/blob/50a6583912087e5af571cef1b5db5184cd6cb260/wte2.dft_bands.out#L50-L115) explicitly reads the atomic positions and cell from saved data. The printed lattice parameter and axes agree to their precision with the [Wannier log](../data/wte2.wout) at 3.493893 and 6.328959 Å. We compare the output coordinates. No inference about the identity of the charge-density file follows from a shared prefix.
 

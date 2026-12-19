@@ -1,59 +1,50 @@
-"""Plots of stored quantities with explicit energy references and units."""
+"""Figures for the ICAP archive. References are local to that calculation."""
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
+from matplotlib.ticker import MultipleLocator
 
 from hamiltonian import DATA
-
-INK = "#192e46"
-BLUE = "#126d89"
-RUST = "#b94f2c"
-GREY = "#647385"
-
-
-def clean_axes(ax):
-    ax.spines[["top", "right"]].set_visible(False)
-    ax.spines[["left", "bottom"]].set_color("#afbdc7")
-    ax.tick_params(length=3, colors=INK)
-    ax.grid(axis="y", color="#e6ebee", linewidth=0.7)
-    ax.set_axisbelow(True)
+import plotstyle as style
 
 
 def bands(table, reference, destination):
-    k = table[:, 1:3]
-    # Reciprocal distances between the corners are stored in inverse angstroms.
+    # The archive sampled 20 equal steps on each segment. Give the segments
+    # their physical lengths using the reciprocal distances in inverse angstroms.
     corners = np.loadtxt(DATA / "wte2_band.labelinfo.dat", usecols=2)
-    anchors = np.arange(0, 81, 20)
-    x = np.interp(np.arange(len(k)), anchors, corners)
-    fig, (top, bottom) = plt.subplots(2, 1, figsize=(9.4, 6.1), sharex=True,
-                                     gridspec_kw={"height_ratios": [2.15, 1]},
-                                     layout="constrained")
-    for ax in (top, bottom):
-        clean_axes(ax)
+    if len(table) != 81 or len(corners) != 5 or np.any(np.diff(corners) <= 0):
+        raise ValueError("Unexpected archived k path")
+    x = np.interp(np.arange(81), np.arange(0, 81, 20), corners)
+    fig, (top, lower) = plt.subplots(2, 1, figsize=(7.4, 4.85), sharex=True,
+                                    gridspec_kw={"height_ratios": [2, 1]})
+    fig.subplots_adjust(left=.105, right=.984, top=.91, bottom=.069, hspace=.055)
+    for letter, ax in zip("ab", [top, lower]):
         for tick in corners[1:-1]:
-            ax.axvline(tick, lw=0.8, color="#bdcad5", zorder=0)
+            ax.axvline(tick, lw=.6, color="#A7AFB6", zorder=0)
         ax.set_xlim(0, x[-1])
-        ax.axhline(0, lw=0.8, color=GREY, ls="--")
-    for i, color in enumerate((BLUE, RUST)):
-        top.plot(x, table[:, 5+i]-reference, color=color, lw=1.6, marker="o",
-                 ms=3.2, label=f"QE {52+i}")
-        top.plot(x, table[:, 7+i]-reference, color=color, lw=1.2, ls=(0, (3, 2)),
-                 label=f"Wannier {26+i}")
-        bottom.plot(x, table[:, 9+i], color=color, lw=1.3, marker="o", ms=3)
-    top.set_title("Monolayer WTe₂   /   Neutral-filling band ranks", loc="left",
-                  weight="bold", pad=12, color=INK)
-    top.set_ylabel("Energy relative to NSCF reference (eV)")
-    top.legend(frameon=False, ncols=2, loc="upper right", fontsize=9, columnspacing=1.2)
-    top.set_ylim(top.get_ylim()[0], top.get_ylim()[1] + 0.24)
-    bottom.set_ylabel("Wannier − QE (meV)")
-    bottom.set_xticks(corners, ["Γ", "X", "M", "Γ", "Y"], fontsize=12)
-    bottom.set_xlabel("Wave vector along the archived path")
-    idx = np.argmax(abs(table[:, 10]))
-    bottom.annotate(f"{table[idx, 10]:.1f} meV at ({k[idx, 0]:g}, {k[idx, 1]:g})",
-                    xy=(x[idx], table[idx, 10]), xytext=(24, 4), textcoords="offset points",
-                    fontsize=9, color=RUST, arrowprops={"arrowstyle": "-", "color": RUST})
-    fig.savefig(destination, dpi=180)
+        ax.axhline(0, lw=.6, color=style.GRAY, ls=(0, (4, 3)), zorder=0)
+        style.panel(ax, letter, .018, .956)
+        style.minor(ax, x=None)
+    for i, color in enumerate((style.BLUE, style.RUST)):
+        top.plot(x, table[:, 5+i]-reference, color=color, ls="none", marker="os"[i],
+                 ms=3.7, mew=.85, mfc="white", zorder=3, label=f"QE {52+i}")
+        top.plot(x, table[:, 7+i]-reference, color=color, lw=1.08, label=f"Wannier {26+i}")
+        lower.plot(x, table[:, 9+i], color=color, lw=.95, marker="os"[i], ms=2.45)
+    top.set_ylabel(r"$E-E_{\mathrm{ref}}$ (eV)")
+    top.legend(ncols=4, loc="lower center", bbox_to_anchor=(.5, 1.005), fontsize=9.5,
+               columnspacing=1.8)
+    lower.set_ylabel(r"$E_{\mathrm{W}} - E_{\mathrm{QE}}$ (meV)")
+    lower.set_xticks(corners, [r"$\Gamma$", "X", "M", r"$\Gamma$", "Y"], fontsize=11)
+    lower.set_ylim(-255, 90)
+    idx = np.argmin(table[:, 10])
+    kx, ky = table[idx, 1:3]
+    label = f"−{abs(table[idx, 10]):.1f} meV at ({kx:.2f}, {ky:g})"
+    lower.annotate(label, xy=(x[idx], table[idx, 10]), xytext=(30, 7),
+                   textcoords="offset points", fontsize=9, color=style.RUST,
+                   bbox=dict(fc="white", ec="none", pad=.32),
+                   arrowprops=dict(arrowstyle="-", lw=.7, color=style.RUST))
+    fig.savefig(destination)
     plt.close(fig)
 
 
@@ -63,38 +54,45 @@ def optical(destination):
             or values[0, 0] != 0 or np.any(np.diff(values[:, 0]) <= 0)):
         raise ValueError("Expected the three-column complex optical spectrum")
     energy, real, imag = values.T
-    fig, ax = plt.subplots(figsize=(7.7, 3.85), layout="constrained")
-    clean_axes(ax)
-    ax.axhline(0, lw=0.8, color=GREY)
-    ax.plot(energy, real, lw=2, color=BLUE, label="Real")
-    ax.plot(energy, imag, lw=2, color=RUST, label="Imaginary", ls="--")
-    ax.set_title("Symmetric optical conductivity   /   xy component", loc="left",
-                 weight="bold", color=INK, pad=12)
-    ax.set(xlim=(0, energy[-1]), xlabel="Photon energy ℏω (eV)", ylabel="Conductivity (S/cm)")
-    ax.legend(loc="lower right", frameon=False)
-    fig.savefig(destination, dpi=180)
+    fig, ax = plt.subplots(figsize=(6.9, 3.03), layout="constrained")
+    ax.axhline(0, lw=.6, color=style.GRAY)
+    ax.plot(energy, real, color=style.BLUE, label=r"$\mathrm{Re}$")
+    ax.plot(energy, imag, color=style.RUST, label=r"$\mathrm{Im}$", ls=(0, (4, 2)))
+    ax.set(xlim=(0, energy[-1]), xlabel=r"Photon energy, $\hbar\omega$ (eV)",
+           ylabel=r"$\sigma_{xy}^{\mathrm{sym}}$ (S cm$^{-1}$)")
+    ax.xaxis.set_major_locator(MultipleLocator(.5))
+    style.minor(ax, x=5)
+    ax.legend(loc="lower right", fontsize=10, ncols=2, columnspacing=1.1)
+    fig.savefig(destination)
     plt.close(fig)
 
 
 def ribbon(records, destination):
-    fig, axes = plt.subplots(1, 2, sharey=True, figsize=(8, 3.9), layout="constrained")
-    for ax, width in zip(axes, (30, 40)):
-        clean_axes(ax)
+    fig, axes = plt.subplots(1, 2, sharey=True, figsize=(7.45, 3.07))
+    fig.subplots_adjust(left=.083, right=.968, bottom=.19, top=.975, wspace=.078)
+    for ax, letter, width in zip(axes, "ab", (30, 40)):
         subset = records[(records[:, 0] == width) & (abs(records[:, 1]) == .3)]
-        for direction, color in [(1, BLUE), (-1, RUST)]:
+        for direction, color, marker in [(1, style.BLUE, "o"), (-1, style.RUST, "s")]:
             data = subset[direction * subset[:, 1] > 0]
+            if len(data) == 0:
+                raise ValueError("Missing ribbon levels")
+            label = r"$k_x = " + ("+" if direction == 1 else "-") + "0.30$"
             ax.scatter(data[:, 2]*1000, data[:, 3]*100, facecolor="none", edgecolor=color,
-                       s=25, label=f"{direction*.3:+.2f}", marker="o" if direction == 1 else "s")
-        ax.set_title(f"{width} cells", loc="left", color=INK, weight="bold")
-        ax.set(xlim=(-305, 305), ylim=(-3, 105), xticks=[-300, -150, 0, 150, 300])
-        ax.legend(title="Fractional kₓ", loc="upper right", frameon=False)
+                       s=14.5, lw=.77, label=label, marker=marker)
+        style.panel(ax, letter, .04, .955)
+        ax.text(.16, .95, f"{width} cells", transform=ax.transAxes, va="top")
+        ax.set(xlim=(-315, 315), ylim=(-4, 109), xticks=[-300, -150, 0, 150, 300])
+        ax.axvline(0, lw=.58, color=style.GRAY, ls=(0, (4, 3)), zorder=0)
+        style.minor(ax, x=3)
+    axes[1].legend(loc="upper right", fontsize=9, handlelength=1.1)
     axes[0].set_ylabel("Weight in first three cells (%)")
-    fig.supxlabel("Energy relative to NSCF reference (meV)", fontsize=10)
-    fig.savefig(destination, dpi=180)
+    fig.supxlabel(r"$E-E_{\mathrm{ref}}$ (meV)", fontsize=10.5, x=.525, y=.023)
+    fig.savefig(destination)
     plt.close(fig)
 
 
 def render(results, destination, reference):
+    style.apply()
     destination.mkdir(exist_ok=True, parents=True)
     bands(np.loadtxt(results / "path.tsv", skiprows=1), reference, destination / "bands.png")
     optical(destination / "optical.png")

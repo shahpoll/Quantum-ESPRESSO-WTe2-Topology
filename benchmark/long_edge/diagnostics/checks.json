@@ -1,0 +1,16 @@
+{
+  "fermi_reference_eV": 1.9745585571368112,
+  "near_edge_margin_meV": 1.3473721281433981,
+  "bracket_projections": [
+    {
+      "q_num": 33135,
+      "projected_gap_meV": 99.81342397189619,
+      "min_dft_clearance_meV": 1.838781796781097
+    },
+    {
+      "q_num": 33137,
+      "projected_gap_meV": 99.82924921889169,
+      "min_dft_clearance_meV": 1.840489420734004
+    }
+  ]
+}

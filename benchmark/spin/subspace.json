@@ -1,0 +1,192 @@
+[
+  {
+    "tick": 33137,
+    "k": 0.08427174886067708,
+    "branch": "lower",
+    "width": 40,
+    "negative_eigenstate_overlap2": [
+      [
+        0.997983414259067,
+        0.0020165204871640603
+      ],
+      [
+        0.002016520237410635,
+        0.9979834002155025
+      ]
+    ],
+    "min_subspace_overlap2": 0.9999999147378698,
+    "positive_splitting_meV": 0.0015297814055514891,
+    "negative_splitting_meV": 0.0005560282954064633
+  },
+  {
+    "tick": 33137,
+    "k": 0.08427174886067708,
+    "branch": "lower",
+    "width": 64,
+    "negative_eigenstate_overlap2": [
+      [
+        0.9999866114993816,
+        1.3314717570072067e-05
+      ],
+      [
+        1.3314710779058018e-05,
+        0.9999865981281159
+      ]
+    ],
+    "min_subspace_overlap2": 0.999999911982833,
+    "positive_splitting_meV": 0.0015160653448198502,
+    "negative_splitting_meV": 0.0005523578368027415
+  },
+  {
+    "tick": 36864,
+    "k": 0.09375,
+    "branch": "lower",
+    "width": 40,
+    "negative_eigenstate_overlap2": [
+      [
+        0.9999994086492113,
+        5.733592490209245e-07
+      ],
+      [
+        5.733598205696906e-07,
+        0.9999994109083211
+      ]
+    ],
+    "min_subspace_overlap2": 0.9999999817699551,
+    "positive_splitting_meV": 0.0017029027392645446,
+    "negative_splitting_meV": 0.0015247195732648322
+  },
+  {
+    "tick": 36864,
+    "k": 0.09375,
+    "branch": "lower",
+    "width": 64,
+    "negative_eigenstate_overlap2": [
+      [
+        0.99999998200659,
+        1.42935133782054e-13
+      ],
+      [
+        1.429367598240631e-13,
+        0.9999999842679276
+      ]
+    ],
+    "min_subspace_overlap2": 0.9999999820067308,
+    "positive_splitting_meV": 0.0017028991630141377,
+    "negative_splitting_meV": 0.001524714991152365
+  },
+  {
+    "tick": 49152,
+    "k": 0.125,
+    "branch": "upper",
+    "width": 40,
+    "negative_eigenstate_overlap2": [
+      [
+        0.936970575739759,
+        0.06302940758264908
+      ],
+      [
+        0.06302940714294904,
+        0.9369705752408396
+      ]
+    ],
+    "min_subspace_overlap2": 0.9999999810957784,
+    "positive_splitting_meV": 0.0006786072619391348,
+    "negative_splitting_meV": 0.002438150202621614
+  },
+  {
+    "tick": 49152,
+    "k": 0.125,
+    "branch": "upper",
+    "width": 64,
+    "negative_eigenstate_overlap2": [
+      [
+        0.9996112107139598,
+        0.0003887710510858575
+      ],
+      [
+        0.00038877104639683716,
+        0.9996112101458727
+      ]
+    ],
+    "min_subspace_overlap2": 0.9999999810096029,
+    "positive_splitting_meV": 0.0006605038818108255,
+    "negative_splitting_meV": 0.0023429476416758632
+  },
+  {
+    "tick": 55296,
+    "k": 0.140625,
+    "branch": "upper",
+    "width": 40,
+    "negative_eigenstate_overlap2": [
+      [
+        0.9355986094489435,
+        0.06440138465402911
+      ],
+      [
+        0.06440138459410778,
+        0.9355986091555121
+      ]
+    ],
+    "min_subspace_overlap2": 0.9999999935545383,
+    "positive_splitting_meV": 0.0022556895027392443,
+    "negative_splitting_meV": 0.00020216509977188934
+  },
+  {
+    "tick": 55296,
+    "k": 0.140625,
+    "branch": "upper",
+    "width": 64,
+    "negative_eigenstate_overlap2": [
+      [
+        0.9999843030823666,
+        1.569094846967957e-05
+      ],
+      [
+        1.5690948431868124e-05,
+        0.9999843028407833
+      ]
+    ],
+    "min_subspace_overlap2": 0.9999999937882429,
+    "positive_splitting_meV": 0.002255524552907673,
+    "negative_splitting_meV": 0.00017707100363750783
+  },
+  {
+    "tick": 56320,
+    "k": 0.14322916666666666,
+    "branch": "upper",
+    "width": 40,
+    "negative_eigenstate_overlap2": [
+      [
+        0.9693609510185983,
+        0.03063904378304439
+      ],
+      [
+        0.030639043827216345,
+        0.9693609508343541
+      ]
+    ],
+    "min_subspace_overlap2": 0.999999994445598,
+    "positive_splitting_meV": 0.002513249783842042,
+    "negative_splitting_meV": 0.00019729084366204575
+  },
+  {
+    "tick": 56320,
+    "k": 0.14322916666666666,
+    "branch": "upper",
+    "width": 64,
+    "negative_eigenstate_overlap2": [
+      [
+        0.9999961252701688,
+        3.869570187688292e-06
+      ],
+      [
+        3.869570200109374e-06,
+        0.999996125037603
+      ]
+    ],
+    "min_subspace_overlap2": 0.9999999946074554,
+    "positive_splitting_meV": 0.0025131651932852606,
+    "negative_splitting_meV": 0.0001847780515262798
+  }
+]

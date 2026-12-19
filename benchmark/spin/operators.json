@@ -1,0 +1,16 @@
+{
+  "mesh": 72,
+  "files": {
+    "p010_long.chk": "b5aaf516f283741990adc916410ee975042c8ffd30dfff34a64d5b63cd5d4746",
+    "p010_long_hr.dat": "d3fa829e55ad05c60837665e2045417e6908cf55422914f4a16168584c18af8d",
+    "p010_long_wsvec.dat": "ae54f21f90c86a1810bfe9b9b1887abde541e1c37c5350d3dd38a116c19c07a8",
+    "p010_long.eig": "a07ff76e3d87e4376e2cd635e033d42719631a9c0a01a4a0e7586f011fa74504",
+    "validation.json": "a0c4e8704cbd4ab7fd7841c8695bf70cca1151e2ba8338fdc88a894b7ebfc321"
+  },
+  "max_orthogonality_error": 8.992806499463768e-14,
+  "max_H_block_error_eV": 7.034774569267921e-07,
+  "grid_roundtrip_max": 7.640399661428378e-15,
+  "sewing_antisym_max": 2.9976044484746282e-15,
+  "max_bulk_T2_defect_norm": 1.1092425899744661e-09,
+  "max_bulk_spin_odd_error": 8.397544685595504e-07
+}
