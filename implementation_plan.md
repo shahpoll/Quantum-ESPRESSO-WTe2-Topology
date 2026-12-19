@@ -1,1 +1,3 @@
-/home/pollob/.gemini/antigravity/brain/3462f099-420d-4775-8ace-e09c3fd1c29d/implementation_plan.md
+# Implementation plan
+
+This entry originally linked to a local file. The backup contains no copy of that file.
